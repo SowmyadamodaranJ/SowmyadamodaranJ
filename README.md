@@ -1,266 +1,180 @@
-<div align="center">
 
-# Hi 👋, I'm Sowmya Damodaran
+# 👋 Hey, I'm Sowmya Damodaran
 
-### 🚀 AI Developer | Flutter Developer | Full Stack Learner | MLOps Enthusiast
+### 💻 Python Developer • Java Programmer • AI Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+AI+Powered+Applications;Flutter+%7C+Full+Stack+%7C+Python;Hackathon+Builder;Always+Learning+New+Technologies" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Python+Developer;Java+Programmer;AI+Enthusiast;Learning+by+Building;Future+Software+Engineer" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&label=Profile%20Views&color=3B82F6&style=for-the-badge"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&style=for-the-badge&color=blue"/>
+</p>
 
 ---
 
-# 👨‍💻 About Me
+# 🚀 About Me
 
-🎓 Information Technology Student
+🎓 Third Year Information Technology Student
 
 🏫 Chennai Institute of Technology
 
-💡 Passionate about solving real-world problems using AI and Software Engineering.
+I enjoy learning through real-world projects and continuously improving my programming skills.
 
-🚀 Currently building innovative AI-powered applications and participating in hackathons.
+### 🌱 Currently Learning
 
-🌱 Currently Learning
-
-- Flutter
-- Firebase
-- FastAPI
-- MLOps
-- Docker
+- Artificial Intelligence
 - Machine Learning
-
-🎯 Goals
-
-- Crack top product company placements
-- Build impactful AI products
-- Contribute to Open Source
-- Win National Hackathons
+- Data Structures & Algorithms
+- Mobile App Development
+- Git & GitHub
 
 ---
 
-# 🚀 Tech Stack
+# 💻 Languages
 
-### Languages
-
-<p align="left">
-
+<p>
 <img src="https://skillicons.dev/icons?i=python"/>
 <img src="https://skillicons.dev/icons?i=java"/>
-<img src="https://skillicons.dev/icons?i=dart"/>
-<img src="https://skillicons.dev/icons?i=cpp"/>
-<img src="https://skillicons.dev/icons?i=js"/>
-
 </p>
 
-### Frontend
+# 🛠 Tools
 
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=flutter"/>
-<img src="https://skillicons.dev/icons?i=react"/>
-<img src="https://skillicons.dev/icons?i=html"/>
-<img src="https://skillicons.dev/icons?i=css"/>
-<img src="https://skillicons.dev/icons?i=tailwind"/>
-
-</p>
-
-### Backend
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=fastapi"/>
-<img src="https://skillicons.dev/icons?i=firebase"/>
-<img src="https://skillicons.dev/icons?i=flask"/>
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-
-</p>
-
-### Database
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-<img src="https://skillicons.dev/icons?i=sqlite"/>
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-</p>
-
-### AI / ML
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=tensorflow"/>
-<img src="https://skillicons.dev/icons?i=pytorch"/>
-
-</p>
-
-### Tools
-
-<p align="left">
-
+<p>
 <img src="https://skillicons.dev/icons?i=git"/>
 <img src="https://skillicons.dev/icons?i=github"/>
 <img src="https://skillicons.dev/icons?i=vscode"/>
 <img src="https://skillicons.dev/icons?i=androidstudio"/>
-<img src="https://skillicons.dev/icons?i=docker"/>
-
 </p>
 
 ---
 
-# 📌 Featured Projects
+# 📈 Learning Progress
+
+```text
+Python                     ██████████░░ 75%
+Java                       ████████░░░░ 65%
+Problem Solving            ███████░░░░░ 60%
+Artificial Intelligence    █████░░░░░░░ 45%
+Git & GitHub              ███████░░░░░ 60%
+```
+
+---
+
+# 🚀 Featured Projects
 
 ## 🎓 Campus Companion
+Smart student companion application.
 
-AI-powered smart college assistant built using Flutter.
-
-Features
-
+**Highlights**
 - Attendance
-- Notes
 - Timetable
-- AI Assistant
-- Placement Tracker
+- Notes
+- Placement Tracking
 - Career Guidance
+- AI Assistant
 
 ---
 
 ## 🏭 Smart Factory Predictive Maintenance
 
-Machine Learning + MLOps project for predicting industrial machine failures.
-
-Features
-
-- Failure Prediction
-- MLflow
-- Dashboard
-- Monitoring
-- Analytics
+Machine learning project focused on predicting industrial equipment failures.
 
 ---
 
 ## 🔐 Password DNA Analyzer
 
-AI-based password security analyzer.
-
-Features
-
-- Password Strength
-- Crack Time Prediction
-- Mutation Resistance
-- AI Security Score
+Password analysis and security evaluation project.
 
 ---
 
 ## 🧠 Mentora
 
-AI Interview Preparation Platform
-
-- Mock Interviews
-- Confidence Analysis
-- AI Feedback
-- Progress Dashboard
+AI-powered interview preparation platform.
 
 ---
 
 ## 🚑 RoadSOS
 
-Emergency Road Safety Application
-
-- Accident Detection
-- SOS Alerts
-- Nearby Hospitals
-- Live Location
+Emergency response and road safety application.
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&theme=tokyonight"/>
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&theme=github_dark&hide_border=true"/>
 </p>
 
 ---
 
-# 🔥 Contribution Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SowmyadamodaranJ&theme=tokyonight"/>
-
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SowmyadamodaranJ&theme=github-dark-blue&hide_border=true"/>
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 📈 Activity Graph
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SowmyadamodaranJ&theme=tokyonight&row=1&column=7"/>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowmyadamodaranJ&theme=github-dark"/>
 </p>
 
 ---
 
-# 📈 Contribution Graph
+# 🎯 2026 Goals
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowmyadamodaranJ&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 💼 Current Focus
-
-✔ Flutter Development
-
-✔ Artificial Intelligence
-
-✔ Machine Learning
-
-✔ MLOps
-
-✔ Full Stack Development
-
-✔ Cyber Security
-
-✔ Hackathons
+- Master Python
+- Improve Java
+- Learn AI Fundamentals
+- Build Production Projects
+- Participate in Hackathons
+- Contribute to Open Source
+- Prepare for Software Engineering Placements
 
 ---
 
-# 📫 Connect With Me
+# 📅 Developer Journey
 
-<p align="left">
+```text
+2025
+│
+├── Started Python
+├── Started Java
+├── Academic Projects
+│
+2026
+│
+├── Campus Companion
+├── Smart Factory PdM
+├── Password DNA Analyzer
+├── Mentora
+└── Placement Preparation
+```
 
-<a href="mailto:jsdamu2007@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+---
 
-<a href="https://github.com/SowmyadamodaranJ">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
+# 💡 Developer Philosophy
 
-<!-- Replace with your LinkedIn URL -->
-<a href="#">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+> "I believe the best way to learn programming is by building projects that solve real problems."
 
-</p>
+---
+
+# 📫 Connect
+
+- 📧 Email: jsdamu2007@gmail.com
+- 🐙 GitHub: https://github.com/SowmyadamodaranJ
 
 ---
 
 <div align="center">
 
-### 💡 "Building intelligent solutions that create real-world impact."
+## ⭐ Thanks for visiting!
 
-⭐ Thanks for visiting my profile!
+*"Learning one project at a time, building one solution at a time."*
 
 </div>
+
