@@ -1,327 +1,182 @@
-<div align="center">
+# SOWMYA DAMODARAN J
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:22D3EE,100:8B5CF6&height=260&section=header&text=Sowmya%20Damodaran%20J&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20•%20Data%20Analytics%20•%20MLOps%20•%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=2563EB&center=true&vCenter=true&width=750&lines=AI+Engineer+in+Progress;Exploring+Machine+Learning+%26+Agentic+AI;Building+Ideas+Into+Intelligent+Products;Technology+Meets+Creativity](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1400\&color=2563EB\&center=true\&vCenter=true\&width=750\&lines=AI+Engineer+in+Progress;Exploring+Machine+Learning+%26+Agentic+AI;Building+Ideas+Into+Intelligent+Products;Technology+Meets+Creativity)" alt="Introduction" />
+\</p>
 
-<br/>
+\<p align="center">
+&#x20; \<a href="[https://github.com/SowmyadamodaranJ](https://github.com/SowmyadamodaranJ)">GitHub\</a> ·
+&#x20; \<a href="[https://linkedin.com/in/sowmya-damodaran-j-69232732a](https://linkedin.com/in/sowmya-damodaran-j-69232732a)">LinkedIn\</a> ·
+&#x20; \<a href="[https://leetcode.com/u/Sowmya_damodaran/](https://leetcode.com/u/Sowmya_damodaran/)">LeetCode\</a> ·
+&#x20; \<a href="[https://www.codechef.com/users/damodaran_2007](https://www.codechef.com/users/damodaran_2007)">CodeChef\</a> ·
+&#x20; \<a href="mailto\:jsdamu2007\@gmail.com">Email\</a>
+\</p>
 
-<a href="https://github.com/SowmyadamodaranJ">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Building+practical+AI-powered+products;Turning+ideas+into+intelligent+systems;4x+Hackathon+Finalist+%7C+Top+20+Twice;Always+shipping.+Always+learning.&font=Fira+Code&center=true&width=650&height=45&color=22D3EE&vCenter=true&size=22&pause=1500&background=00000000"/>
-</a>
+---
 
-<br/>
+\<table>
+\<tr>
+\<td width="36%" align="center" valign="middle">
+&#x20; \<img src="assets/profile-photo.png" width="250" alt="Sowmya Damodaran J" />
+&#x20; \<br/>\<br/>
+&#x20; \<b>CREATIVE THINKER\</b>
+&#x20; \<br/>
+&#x20; \<sub>Developer · Designer · Problem Solver\</sub>
+\</td>
+\<td width="64%" valign="middle">
 
-<p>
-  <a href="https://www.linkedin.com/in/sowmya-damodaran-j-69232732a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jsdamu2007@email.com"><img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/Sowmya_damodaran/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-  <a href="https://github.com/SowmyadamodaranJ"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+## Hey, I'm Sowmya! 👋
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&label=Profile%20Views&color=22D3EE&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/SowmyadamodaranJ?label=Followers&style=flat-square&color=8B5CF6"/>
-  <img src="https://img.shields.io/github/stars/SowmyadamodaranJ?affiliations=OWNER&style=flat-square&color=22D3EE&label=Stars"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-8B5CF6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Hackathon-Builder-22D3EE?style=flat-square"/>
-</p>
+An Information Technology undergraduate at **Chennai Institute of Technology**, passionate about Artificial Intelligence, emerging technologies and creative problem-solving.
 
-</div>
+I enjoy exploring ideas, understanding how things work, and transforming concepts into practical digital experiences.
 
-<br/>
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
+- 🧠 Interested in intelligent systems, LLMs and AI research.
+- 💻 Building AI-powered and full-stack applications.
+- 🎨 Creating visual designs, posters and digital content.
+- 🚀 Continuously experimenting, learning and building.
 
-## 🧠 About Me
+**My philosophy:** Think differently. Build purposefully. Create something meaningful.
 
-```python
-class Developer:
-    def __init__(self):
-        self.name          = "Sowmya Damodaran J"
-        self.role          = "AI Engineer | Data Analytics | MLOps | Full Stack Developer"
-        self.focus         = ["Applied AI", "Machine Learning", "MLOps Pipelines", "Product Engineering"]
-        self.mission       = "Build practical AI-powered products that solve real-world problems"
-        self.current_work  = ["LifeOS", "Smart Factory Predictive Maintenance", "Finance Controller AI"]
-        self.goal          = "Ship intelligent systems people actually use"
-        self.based_in      = "Tamil Nadu, India 🇮🇳"
+\</td>
+\</tr>
+\</table>
 
-    def say_hi(self):
-        print("Thanks for stopping by — let's build something intelligent.")
+---
 
-me = Developer()
-me.say_hi()
-```
+## ⎔ WHAT I'M EXPLORING
 
-<br/>
+| Area                    | Interests                                            |
+| ----------------------- | ---------------------------------------------------- |
+| Artificial Intelligence | Machine Learning, Generative AI, Agentic AI          |
+| AI Research             | Intelligent systems, LLMs, applied AI                |
+| Software Development    | Full-stack applications, API development             |
+| Creative Technology     | Visual communication, digital design                 |
+| Problem Solving         | Data Structures, Algorithms, competitive programming |
 
-## 📊 Developer Snapshot
+---
 
-<div align="center">
+## ⎔ SELECTED PROJECTS
 
-| 🚀 Projects | 🏆 Hackathons | 🥇 Finalist | 🎯 Top 20 |
-|:---:|:---:|:---:|:---:|
-| **6+** | **4+** | **4×** | **2×** |
+### 01 — Smart Factory Predictive Maintenance
 
-| 💻 Languages | 🧭 Domains |
-|:---:|:---:|
-| Python · Java · SQL | AI · ML · Data Analytics · MLOps |
+An ML-powered predictive maintenance system designed to identify potential equipment failures and support proactive maintenance decisions.
 
-</div>
+`Python` `XGBoost` `MLflow` `SHAP` `FastAPI`
 
-<br/>
+### 02 — Mentora AI Interview Coach
 
-## 🎯 Current Focus
+An AI-powered interview preparation platform featuring mock interviews, speech recognition, feedback, confidence insights and performance analytics.
 
-<div align="center">
+`AI Integration` `Speech Recognition` `Full Stack` `Analytics`
 
-<img src="https://img.shields.io/badge/Building-AI%20Products-0D1117?style=for-the-badge&logo=openai&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-0D1117?style=for-the-badge&logo=tensorflow&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-0D1117?style=for-the-badge&logo=googleanalytics&logoColor=22D3EE"/>
-<br/>
-<img src="https://img.shields.io/badge/MLOps-0D1117?style=for-the-badge&logo=mlflow&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Full%20Stack%20Dev-0D1117?style=for-the-badge&logo=react&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Open%20Source-0D1117?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Hackathons-0D1117?style=for-the-badge&logo=devpost&logoColor=22D3EE"/>
+🔗 [Explore Mentora](https://mentora-by-damo.vercel.app/)
 
-</div>
+### 03 — HarvestOps
 
-<br/>
+An intelligent AgTech decision-support platform designed to help farmers evaluate post-harvest selling, storage and mandi-market options.
 
-## 🛠️ Tech Stack
+`FastAPI` `React` `AI Integration` `Market Intelligence`
 
-<div align="center">
+---
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=dark"/><img src="https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=mysql&logoColor=22D3EE"/>
+## ⎔ TECHNOLOGY TOOLKIT
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter&theme=dark"/>
+**Programming Languages**
 
-**Backend**
-<br/>
-<img src="https://skillicons.dev/icons?i=flask&theme=dark"/>
 
-**Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,sqlite&theme=dark"/>
 
-**Machine Learning**
-<br/>
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/XGBoost-0D1117?style=flat-square&logo=xgboost&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/MLflow-0D1117?style=flat-square&logo=mlflow&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=plotly&logoColor=22D3EE"/>
+\
 
-**Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman,linux&theme=dark"/>
 
-</div>
+**AI & Machine Learning**
 
-<br/>
 
-## 📈 GitHub Analytics
 
-<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=ffffff&border_color=22D3EE&hide_border=false" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&text_color=ffffff&border_color=22D3EE&hide_border=false" width="40%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SowmyadamodaranJ&theme=tokyonight&background=0D1117&stroke=22D3EE&ring=8B5CF6&fire=22D3EE&currStreakLabel=22D3EE&border=22D3EE" width="70%"/>
+\
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowmyadamodaranJ&theme=tokyo-night&bg_color=0D1117&color=22D3EE&line=8B5CF6&point=ffffff&hide_border=true" width="90%"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=SowmyadamodaranJ&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10" width="90%"/>
+**Frontend & Backend**
 
-<img src="https://raw.githubusercontent.com/SowmyadamodaranJ/SowmyadamodaranJ/output/github-contribution-grid-snake-dark.svg" width="90%"/>
 
-</div>
 
-<br/>
 
-## 💡 Featured AI Products
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+\
 
-### 🧩 LifeOS
-**Status:** 🟢 Active Development
 
-AI Student Success Platform helping students improve productivity, planning, and decision-making.
+**Cloud & Development Tools**
 
-**Tech Stack:** React · TypeScript · Tailwind · Node.js · FastAPI
 
-**Features:**
-- Decision intelligence for academic planning
-- Adaptive scheduling engine
-- What-if scenario simulator
 
-[![Repo](https://img.shields.io/badge/View-Repository-22D3EE?style=for-the-badge&logo=github)](#)
 
-</td>
-<td width="50%" valign="top">
+\
 
-### 🏭 Smart Factory Predictive Maintenance
-**Status:** 🟢 Active Development
 
-Enterprise MLOps platform for predictive maintenance in industrial settings.
+**Cybersecurity**
 
-**Tech Stack:** Python · Scikit-learn · MLflow · MongoDB
 
-**Features:**
-- Failure prediction pipeline
-- Real-time sensor data ingestion
-- MLOps model monitoring
 
-[![Repo](https://img.shields.io/badge/View-Repository-8B5CF6?style=for-the-badge&logo=github)](#)
+\
 
-</td>
-</tr>
 
-<tr>
-<td width="50%" valign="top">
+---
 
-### 💰 Finance Controller AI
-**Status:** 🟢 Active Development
+## ⎔ THE CREATIVE SIDE
 
-AI-powered financial intelligence platform for smarter money decisions.
+Technology isn't the only way I express ideas. I also enjoy designing and communicating visually.
 
-**Tech Stack:** Python · Pandas · Flask · MySQL
+| Creative Skill           | Tools & Work                             |
+| ------------------------ | ---------------------------------------- |
+| Graphic Design           | Canva                                    |
+| Digital Content Creation | Adobe Express                            |
+| Poster Design            | Event and promotional creatives          |
+| Visual Storytelling      | Layouts, typography and composition      |
+| Creative Editing         | Digital graphics and presentation design |
 
-**Features:**
-- Spend pattern analysis
-- Predictive budgeting
-- Financial risk scoring
+---
 
-[![Repo](https://img.shields.io/badge/View-Repository-22D3EE?style=for-the-badge&logo=github)](#)
+## ⎔ ACHIEVEMENTS & LEARNING
 
-</td>
-<td width="50%" valign="top">
+\<p align="center">   \<img src="[https://img.shields.io/badge/600%2B-Coding_Problems-2563EB?style=for-the-badge](https://img.shields.io/badge/600%2B-Coding_Problems-2563EB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/5×-National_Level_Hackathon_Finalist-6D5CE8?style=for-the-badge](https://img.shields.io/badge/5×-National_Level_Hackathon_Finalist-6D5CE8?style=for-the-badge)" /> \</p>
 
-### 🌾 Refined Harvest
-**Status:** 🟢 Active Development
+- 🏆 National-level hackathon finalist — 5 times.
+- 💻 600+ coding problems solved across coding platforms.
+- 🔐 Internship exposure in cybersecurity.
+- ☁️ Internship exposure in cloud computing.
+- 🌐 Internship exposure in full-stack development.
 
-Agriculture and Food Technology AI platform for improved yield and quality decisions.
+**Certifications & Learning**
 
-**Tech Stack:** Python · OpenCV · Scikit-learn
+- Introduction to Modern AI
+- Introduction to Large Language Models
+- Anthropic Courses
+- Introduction to Data Science
+- AWS Cloud Essentials
+- Introduction to Cybersecurity
+- Introduction to IoT and Digital Transformation
 
-**Features:**
-- Crop/quality analysis
-- Yield prediction
-- Field-level insights
+---
 
-[![Repo](https://img.shields.io/badge/View-Repository-8B5CF6?style=for-the-badge&logo=github)](#)
+## ⎔ GITHUB ACTIVITY
 
-</td>
-</tr>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB](https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ\&show_icons=true\&hide_border=true\&theme=default\&title_color=2563EB\&icon_color=2563EB)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&hide_border=true&theme=default&title_color=2563EB](https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ\&layout=compact\&hide_border=true\&theme=default\&title_color=2563EB)" /> \</p>
 
-<tr>
-<td width="50%" valign="top">
+\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=SowmyadamodaranJ&hide_border=true&theme=default&ring=2563EB&fire=2563EB&currStreakLabel=2563EB](https://streak-stats.demolab.com?user=SowmyadamodaranJ\&hide_border=true\&theme=default\&ring=2563EB\&fire=2563EB\&currStreakLabel=2563EB)" /> \</p>
 
-### 🔐 Password DNA Analyzer
-**Status:** ✅ Completed
+---
 
-Cybersecurity project for password intelligence and strength profiling.
+## ⌗ LET'S CONNECT
 
-**Tech Stack:** Python · Cryptography
+Interested in AI engineering, research, hackathons, collaborative development and creative technology.
 
-**Features:**
-- Password strength scoring
-- Pattern/entropy analysis
-- Vulnerability detection
+\<p align="center">   \<a href="mailto\:jsdamu2007\@gmail.com">EMAIL\</a> ·   \<a href="[https://linkedin.com/in/sowmya-damodaran-j-69232732a](https://linkedin.com/in/sowmya-damodaran-j-69232732a)">LINKEDIN\</a> ·   \<a href="[https://github.com/SowmyadamodaranJ](https://github.com/SowmyadamodaranJ)">GITHUB\</a> \</p>
 
-[![Repo](https://img.shields.io/badge/View-Repository-22D3EE?style=for-the-badge&logo=github)](#)
+\<p align="center">   \<i>Think beyond the ordinary. Create beyond expectations.\</i> \</p>
 
-</td>
-<td width="50%" valign="top">
-
-### 🩺 VitalAI
-**Status:** ✅ Completed
-
-AI Healthcare Assistant for early symptom triage and guidance.
-
-**Tech Stack:** Python · Scikit-learn · Flask
-
-**Features:**
-- Symptom-based risk assessment
-- Health recommendation engine
-- Clean conversational interface
-
-[![Repo](https://img.shields.io/badge/View-Repository-8B5CF6?style=for-the-badge&logo=github)](#)
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🏆 Achievements
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="20%">🥇<br/><b>4×</b><br/>Hackathon Finalist</td>
-<td align="center" width="20%">🎯<br/><b>2×</b><br/>Top 20 Finalist</td>
-<td align="center" width="20%">🚀<br/><b>6+</b><br/>AI & Full Stack Projects</td>
-<td align="center" width="20%">🧠<br/>Machine Learning<br/>Projects</td>
-<td align="center" width="20%">📚<br/>Continuous<br/>Learner</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-## 🗺️ Learning Journey
-
-```
-Python              ●━━━━━━━━━━●  Core strength
-Java                ●━━━━━━━━━●   Solid foundation
-SQL                 ●━━━━━━━━━●   Working proficiency
-Machine Learning     ●━━━━━━━●     Actively building
-Data Analytics       ●━━━━━━━━●   Applied projects
-MLOps                ●━━━━━●       Growing focus
-System Design        ●━━━━●        Learning in depth
-AI Engineering       ●━━━━━━●     Current direction
-```
-
-<br/>
-
-## ✨ Philosophy
-
-<div align="center">
-
-> *"Turning ideas into intelligent products through AI, data, and engineering."*
-
-</div>
-
-<br/>
-
-## 📊 LeetCode
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/Sowmya_damodaran?theme=dark&font=baloo2&ext=heatmap" width="70%"/>
-
-</div>
-
-<br/>
-
-## 📬 Contact
-
-<div align="center">
-
-<a href="https://github.com/SowmyadamodaranJ"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/sowmya-damodaran-j-69232732a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:jsdamu2007@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://leetcode.com/u/Sowmya_damodaran/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:22D3EE,100:0D1117&height=120&section=footer&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=18&animation=fadeIn"/>
+\<p align="center">
+&#x20; \<sub>Thanks for exploring my corner of GitHub! ✨\</sub>
+\</p>
