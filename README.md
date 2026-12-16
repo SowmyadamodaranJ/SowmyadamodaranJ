@@ -26,7 +26,11 @@
 <table>
 <tr>
 <td width="36%" align="center" valign="middle">
-  <img src="assets/profile-glass-card.svg" width="100%" alt="Sowmya Damodaran J portrait card"/>
+  <img src="assets/profile-photo.png" width="235" alt="Sowmya Damodaran J portrait"/>
+  <br/><br/>
+  <strong>CREATIVE THINKER</strong><br/>
+  <sub>Developer · Designer · Problem Solver</sub><br/><br/>
+  <sub><code>5x Hack Finalist</code> · <code>600+ DSA Solved</code></sub>
 </td>
 <td width="64%" valign="middle">
 
