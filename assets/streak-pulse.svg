@@ -57,11 +57,11 @@
 
     <!-- Top Label Row -->
     <text x="52" y="44" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="800" letter-spacing="2.2" fill="#67E8F9">STREAK PULSE</text>
-    <text x="1148" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="600" fill="#94A3B8">Verified: GitHub Public Calendar</text>
+    <text x="1148" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="600" fill="#94A3B8">Verified: GitHub GraphQL API</text>
 
     <!-- Left Metric: Total Contributions -->
     <text x="235" y="92" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#94A3B8">TOTAL CONTRIBUTIONS</text>
-    <text x="235" y="136" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">90</text>
+    <text x="235" y="136" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">91</text>
     <text x="235" y="160" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11.5" fill="#7DD3FC">26 active days (12m)</text>
 
     <!-- Subtle Vertical Connectors -->
@@ -449,7 +449,7 @@
     <rect x="1102.5" y="212" width="15" height="15" rx="3.2" fill="#111B36" fill-opacity="0.75"><title>2026-12-13: 0 contributions</title></rect>
     <rect x="1102.5" y="232" width="15" height="15" rx="3.2" fill="#111B36" fill-opacity="0.75"><title>2026-12-14: 0 contributions</title></rect>
     <rect x="1102.5" y="252" width="15" height="15" rx="3.2" fill="#06B6D4" fill-opacity="0.95"><title>2026-12-15: 4 contributions</title></rect>
-    <rect x="1102.5" y="272" width="15" height="15" rx="3.2" fill="#0E7490" fill-opacity="0.95"><title>2026-12-16: 2 contributions</title></rect>
+    <rect x="1102.5" y="272" width="15" height="15" rx="3.2" fill="#0E7490" fill-opacity="0.95"><title>2026-12-16: 3 contributions</title></rect>
 
     <!-- Heatmap Legend & Footer -->
     <text x="82" y="370" font-family="'Fira Code', monospace" font-size="11" fill="#94A3B8">52-Week Contribution Activity</text>
