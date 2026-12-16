@@ -1,14 +1,14 @@
 # SD — Weekly Momentum Review
 
-_Last generated: 2026-12-16 09:45 IST_
+_Last generated: 2026-12-16 09:47 IST_
 
 ## 1. Verified Public Platform Activity
 
-- **GitHub Contribution Source:** GitHub Public Calendar (through `2026-12-16`)
+- **GitHub Contribution Source:** GitHub GraphQL API (through `2026-12-16`)
 - **GitHub Current Streak:** 2 day(s) (Dec 15 – Dec 16, 2026)
 - **GitHub Longest Streak:** 4 day(s) (Jun 18 – Jun 21, 2026)
-- **GitHub Last 7 Days Contributions (Calendar):** 9
-- **GitHub Total Contributions (12 months):** 93 across 26 active days
+- **GitHub Last 7 Days Contributions (Calendar):** 10
+- **GitHub Total Contributions (12 months):** 94 across 26 active days
 - **LeetCode (`Sowmya_damodaran`):** 342 solved (Easy 226, Medium 110, Hard 6 · Rank #436627)
 - **CodeChef (`damodaran_2007`):** 314 solved · Rating 902 (Highest 903 · Unrated)
 - **Recent Public Events (GitHub Events API limited window):** 0 events · 0 observed commits
