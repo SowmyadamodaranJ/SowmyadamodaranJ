@@ -180,10 +180,14 @@ Beyond coding, I enjoy **creative design**, **poster creation**, and **visual st
 
 ---
 
-## 🔥 Streak Pulse
+## 🔥 Streak Pulse & Contribution Arcade
 
 <p align="center">
   <img src="assets/streak-pulse.svg" width="100%" alt="SD Streak Pulse — Verified GitHub Contribution Streak and Heatmap"/>
+</p>
+
+<p align="center">
+  <img src="assets/contribution-arcade.svg" width="100%" alt="SD Contribution Arcade — Daily Game Animation of Verified GitHub Contributions"/>
 </p>
 
 ---

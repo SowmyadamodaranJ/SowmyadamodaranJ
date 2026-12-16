@@ -32,6 +32,7 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parent.parent
 PROGRESS_PATH = ROOT / "data" / "daily-progress.json"
 STREAK_SVG_PATH = ROOT / "assets" / "streak-pulse.svg"
+ARCADE_SVG_PATH = ROOT / "assets" / "contribution-arcade.svg"
 MOMENTUM_SVG_PATH = ROOT / "assets" / "daily-momentum.svg"
 CODING_SVG_PATH = ROOT / "assets" / "coding-profiles.svg"
 WEEKLY_REVIEW_PATH = ROOT / "data" / "weekly-review.md"
@@ -439,7 +440,11 @@ def parse_codechef_html(raw_html: str) -> dict[str, Any]:
     rating_m = re.search(r'<div[^>]*class="rating-number"[^>]*>\s*(\d+)\s*<', raw_html)
     highest_m = re.search(r"Highest Rating\s*(\d+)", raw_html)
     solved_m = re.search(r"Total Problems Solved:\s*(\d+)", raw_html)
-    stars_m = re.search(r'<span[^>]*class="rating-star"[^>]*>(.*?)</span>', raw_html, flags=re.DOTALL)
+    stars_m = re.search(
+        r'<(?:span|div)[^>]*class="rating-star"[^>]*>(.*?)</(?:span|div)>',
+        raw_html,
+        flags=re.DOTALL,
+    )
 
     if not (rating_m or solved_m):
         raise ValueError("Unable to parse CodeChef stats from profile HTML.")
@@ -726,6 +731,212 @@ def render_streak_pulse_svg(cal: dict[str, Any], out_path: Path, tz_name: str = 
       <rect x="98" y="1" width="12" height="12" rx="2.5" fill="#FFFFFF"/>
       <text x="118" y="11" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">More</text>
     </g>
+  </g>
+</svg>
+'''
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(svg, encoding="utf-8")
+
+
+def render_contribution_arcade_svg(cal: dict[str, Any], out_path: Path, tz_name: str = "Asia/Kolkata") -> None:
+    """Render a daily-updated White & Blue game-animation showcase across the real 52-week contribution grid."""
+    verified = cal.get("status") == "verified"
+    now_str = get_local_now(tz_name).strftime("%Y-%m-%d %H:%M IST")
+
+    total_contrib = cal.get("total_contributions") if verified else None
+    cur_streak = cal.get("current_streak") if verified else None
+    long_streak = cal.get("longest_streak") if verified else None
+    active_days = cal.get("active_days") if verified else None
+
+    score_txt = f"{total_contrib * 10:,} XP" if total_contrib is not None else "-- XP"
+    level_num = (1 + total_contrib // 25) if total_contrib is not None else "--"
+    xp_progress_w = max(8, min(140, int(((total_contrib % 25) / 25) * 140))) if total_contrib is not None else 0
+    combo_txt = f"{cur_streak}x" if cur_streak is not None else "--"
+    best_txt = f"{long_streak}d" if long_streak is not None else "--"
+    active_txt = f"{active_days}" if active_days is not None else "--"
+
+    days = cal.get("days", [])
+    level_colors = {
+        0: "#0A1B3D",
+        1: "#1D4ED8",
+        2: "#2563EB",
+        3: "#38BDF8",
+        4: "#BAE6FD",
+    }
+
+    dur = 18.0
+    lead_offset = 0.50  # head starts 0.50s ahead so all trailing segments start on board
+    cells_markup: list[str] = []
+    runner_markup = ""
+
+    if days:
+        first_dt = dt.date.fromisoformat(days[0]["date"])
+        first_dow = (first_dt.weekday() + 1) % 7
+        padded: list[dict[str, Any] | None] = [None] * first_dow + days
+        weeks: list[list[dict[str, Any] | None]] = [
+            padded[i : i + 7] for i in range(0, len(padded), 7)
+        ][-52:]
+
+        cell = 15
+        gap = 5
+        step = cell + gap
+        grid_w = len(weeks) * step - gap
+        start_x = (1200 - grid_w) / 2
+        start_y = 112
+
+        # Build continuous serpentine path through every grid cell center (every step == 20px)
+        path_points: list[tuple[float, float]] = []
+        coord_to_step: dict[tuple[int, int], int] = {}
+        for w_idx in range(len(weeks)):
+            rows = range(7) if w_idx % 2 == 0 else range(6, -1, -1)
+            for d_idx in rows:
+                cx = start_x + w_idx * step + cell / 2
+                cy = start_y + d_idx * step + cell / 2
+                coord_to_step[(w_idx, d_idx)] = len(path_points)
+                path_points.append((cx, cy))
+
+        total_steps = max(1, len(path_points) - 1)
+        path_d = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in path_points)
+
+        for w_idx, week in enumerate(weeks):
+            for d_idx, item in enumerate(week):
+                if item is None:
+                    continue
+                x = start_x + w_idx * step
+                y = start_y + d_idx * step
+                lvl = max(0, min(4, int(item.get("level", 0))))
+                base = level_colors[lvl]
+                if lvl > 0:
+                    idx = coord_to_step[(w_idx, d_idx)]
+                    p_hit = ((idx / total_steps) - (lead_offset / dur)) % 1.0
+                    p_pre = max(0.001, p_hit - 0.004)
+                    p_post = min(0.994, p_hit + 0.018)
+                    if 0.005 < p_pre < p_hit < p_post < 0.995:
+                        cells_markup.append(
+                            f'<rect x="{x:.1f}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{base}" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8">'
+                            f'<animate attributeName="fill" keyTimes="0;{p_pre:.4f};{p_hit:.4f};{p_post:.4f};1" '
+                            f'values="{base};{base};#FFFFFF;#091A3C;{base}" dur="{dur:.0f}s" repeatCount="indefinite"/>'
+                            f"<title>{esc(item['date'])}: {item['count']} contributions</title></rect>"
+                        )
+                    else:
+                        cells_markup.append(
+                            f'<rect x="{x:.1f}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{base}" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8">'
+                            f"<title>{esc(item['date'])}: {item['count']} contributions</title></rect>"
+                        )
+                else:
+                    cells_markup.append(
+                        f'<rect x="{x:.1f}" y="{y}" width="{cell}" height="{cell}" rx="3.5" fill="{base}" fill-opacity="0.72">'
+                        f"<title>{esc(item['date'])}: 0 contributions</title></rect>"
+                    )
+
+        # Cyber-Snake Runner (5 trailing segments + glowing white/sky-blue head)
+        tail_specs = [
+            (0.00, 4.5, "#1D4ED8", 0.55),
+            (-0.10, 5.2, "#2563EB", 0.70),
+            (-0.20, 6.0, "#38BDF8", 0.82),
+            (-0.30, 6.8, "#7DD3FC", 0.92),
+            (-0.40, 7.6, "#E0F2FE", 0.96),
+        ]
+        trail_els = []
+        for begin_s, radius, col, op in tail_specs:
+            trail_els.append(
+                f'<circle r="{radius}" fill="{col}" opacity="{op}">'
+                f'<animateMotion path="{path_d}" dur="{dur:.0f}s" begin="{begin_s:.2f}s" repeatCount="indefinite"/>'
+                f"</circle>"
+            )
+        head_el = (
+            f'<g filter="url(#arcadeGlow)">'
+            f'<circle r="9.2" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2.2">'
+            f'<animateMotion path="{path_d}" dur="{dur:.0f}s" begin="-{lead_offset:.2f}s" repeatCount="indefinite"/>'
+            f"</circle>"
+            f"</g>"
+        )
+        runner_markup = "\n    ".join(trail_els + [head_el])
+    else:
+        cells_markup.append(
+            '<text x="600" y="190" text-anchor="middle" font-family="\'Segoe UI\', sans-serif" font-size="14" fill="#BAE6FD">'
+            "Contribution arena paused — GitHub calendar data temporarily unavailable."
+            "</text>"
+        )
+
+    arena_markup = "\n    ".join(cells_markup)
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="SD Contribution Arcade — Daily Game Animation of Verified GitHub Contributions">
+  <defs>
+    <linearGradient id="acBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041026"/>
+      <stop offset="50%" stop-color="#0B224D"/>
+      <stop offset="100%" stop-color="#081A3D"/>
+    </linearGradient>
+    <linearGradient id="acGlass" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.035"/>
+    </linearGradient>
+    <linearGradient id="acRim" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="xpFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="arcadeGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="arcadeGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="acClip">
+      <rect width="1200" height="320" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#acClip)">
+    <rect width="1200" height="320" fill="url(#acBg)"/>
+    <rect width="1200" height="320" fill="url(#arcadeGrid)"/>
+    <rect x="20" y="14" width="1160" height="292" rx="20" fill="url(#acGlass)" stroke="url(#acRim)" stroke-width="1.4"/>
+
+    <!-- Top Game HUD -->
+    <text x="48" y="45" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.2" fill="#FFFFFF">SD · CONTRIBUTION ARCADE</text>
+
+    <!-- Level & XP Bar -->
+    <g transform="translate(310, 27)">
+      <rect width="236" height="26" rx="13" fill="#041026" fill-opacity="0.72" stroke="#60A5FA" stroke-opacity="0.55"/>
+      <text x="14" y="17" font-family="'Fira Code', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">LVL {esc(level_num)}</text>
+      <rect x="74" y="9" width="144" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+      <rect x="74" y="9" width="{xp_progress_w}" height="8" rx="4" fill="url(#xpFill)"/>
+    </g>
+
+    <!-- Streak Combo Chip -->
+    <g transform="translate(566, 27)">
+      <rect width="186" height="26" rx="13" fill="#2563EB" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.7"/>
+      <circle cx="15" cy="13" r="3.5" fill="#FFFFFF">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="17" font-family="'Fira Code', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">COMBO: {esc(combo_txt)} · BEST {esc(best_txt)}</text>
+    </g>
+
+    <!-- Score & Active Days -->
+    <text x="1152" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700" fill="#E0F2FE">SCORE: {esc(score_txt)} · {esc(active_txt)} DAYS</text>
+
+    <!-- Arena Inner Glass Frame -->
+    <rect x="44" y="68" width="1112" height="202" rx="14" fill="#041026" fill-opacity="0.68" stroke="#38BDF8" stroke-opacity="0.32"/>
+    <text x="64" y="92" font-family="'Fira Code', monospace" font-size="10.5" font-weight="700" fill="#93C5FD">52-WEEK LIVE CONTRIBUTION RUNNER · COLLECTING ACTIVE COMMIT BLOCKS</text>
+    <text x="1136" y="92" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">AUTO-SYNC: {esc(now_str)}</text>
+
+    <!-- Contribution Blocks & Animated Runner -->
+    {arena_markup}
+    {runner_markup}
+
+    <!-- Bottom Arcade Status Bar -->
+    <text x="48" y="292" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">MODE: DAILY LIVE ARCADE · SOURCE: VERIFIED GITHUB CALENDAR</text>
+    <text x="1152" y="292" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#93C5FD">NEXT SCHEDULED RUN: 8:30 PM IST</text>
   </g>
 </svg>
 '''
@@ -1127,6 +1338,7 @@ def main() -> int:
     cc = fetch_codechef_stats(profile.get("codechef_username", "damodaran_2007"))
 
     render_streak_pulse_svg(cal, STREAK_SVG_PATH, tz_name=tz_name)
+    render_contribution_arcade_svg(cal, ARCADE_SVG_PATH, tz_name=tz_name)
     render_daily_momentum_svg(cal, act, progress, MOMENTUM_SVG_PATH, tz_name=tz_name)
     render_coding_profiles_svg(cal, lc, cc, CODING_SVG_PATH, tz_name=tz_name)
     render_weekly_review_md(cal, act, progress, WEEKLY_REVIEW_PATH, tz_name=tz_name, lc=lc, cc=cc)
@@ -1138,7 +1350,7 @@ def main() -> int:
         )
     print(f"LeetCode: {lc['status']} (solved={lc.get('total_solved')}) | CodeChef: {cc['status']} (solved={cc.get('problems_solved')}, rating={cc.get('rating')})")
     print(
-        f"Generated: {STREAK_SVG_PATH.relative_to(ROOT)}, {MOMENTUM_SVG_PATH.relative_to(ROOT)}, {CODING_SVG_PATH.relative_to(ROOT)}, {WEEKLY_REVIEW_PATH.relative_to(ROOT)}"
+        f"Generated: {STREAK_SVG_PATH.relative_to(ROOT)}, {ARCADE_SVG_PATH.relative_to(ROOT)}, {MOMENTUM_SVG_PATH.relative_to(ROOT)}, {CODING_SVG_PATH.relative_to(ROOT)}, {WEEKLY_REVIEW_PATH.relative_to(ROOT)}"
     )
     return 0
 

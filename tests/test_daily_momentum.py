@@ -85,7 +85,7 @@ class DailyMomentumTests(unittest.TestCase):
 
         cc_sample = (
             '<div class="rating-number"> 902 </div>'
-            '<span class="rating-star"><span>&#9733;</span></span>'
+            '<div class="rating-star"><span>&#9733;</span></div>'
             '<h3>Total Problems Solved: 314</h3>'
             '<small>(Highest Rating 903)</small>'
         )
@@ -121,21 +121,53 @@ class DailyMomentumTests(unittest.TestCase):
         progress = {"entries": []}
         with tempfile.TemporaryDirectory() as tmp:
             sp = Path(tmp) / "streak-pulse.svg"
+            ac = Path(tmp) / "contribution-arcade.svg"
             dm = Path(tmp) / "daily-momentum.svg"
             cp = Path(tmp) / "coding-profiles.svg"
             wr = Path(tmp) / "weekly-review.md"
             gdm.render_streak_pulse_svg(cal_unavail, sp)
+            gdm.render_contribution_arcade_svg(cal_unavail, ac)
             gdm.render_daily_momentum_svg(cal_unavail, act_unavail, progress, dm)
             gdm.render_coding_profiles_svg(cal_unavail, lc_unavail, cc_unavail, cp)
             gdm.render_weekly_review_md(cal_unavail, act_unavail, progress, wr)
 
             ET.parse(sp)
+            ET.parse(ac)
             ET.parse(dm)
             ET.parse(cp)
             self.assertIn("--", sp.read_text(encoding="utf-8"))
+            self.assertIn("SD · CONTRIBUTION ARCADE", ac.read_text(encoding="utf-8"))
             self.assertIn("Unavailable", dm.read_text(encoding="utf-8"))
             self.assertIn("SD · CODING PROFILES", cp.read_text(encoding="utf-8"))
             self.assertIn("Weekly Momentum Review", wr.read_text(encoding="utf-8"))
+
+    def test_contribution_arcade_verified_render(self) -> None:
+        cal_ok = {
+            "status": "verified",
+            "source": "GitHub Public Calendar",
+            "total_contributions": 45,
+            "days": [
+                {"date": "2026-12-10", "count": 2, "level": 1},
+                {"date": "2026-12-11", "count": 0, "level": 0},
+                {"date": "2026-12-12", "count": 4, "level": 3},
+                {"date": "2026-12-13", "count": 1, "level": 1},
+            ],
+            "current_streak": 2,
+            "current_range": "Dec 12 – Dec 13, 2026",
+            "longest_streak": 2,
+            "longest_range": "Dec 12 – Dec 13, 2026",
+            "active_days": 3,
+            "latest_date": "2026-12-13",
+            "is_stale": False,
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            ac = Path(tmp) / "contribution-arcade.svg"
+            gdm.render_contribution_arcade_svg(cal_ok, ac)
+            ET.parse(ac)
+            txt = ac.read_text(encoding="utf-8")
+            self.assertIn("450 XP", txt)
+            self.assertIn("COMBO: 2x", txt)
+            self.assertIn("animateMotion", txt)
 
     def test_duplicate_date_latest_valid_entry_wins(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
