@@ -1,72 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" fill="none">
   <defs>
-    <linearGradient id="qBg" x1="0" y1="0" x2="1200" y2="185" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B19"/>
-      <stop offset="50%" stop-color="#111936"/>
-      <stop offset="100%" stop-color="#0A1024"/>
+    <linearGradient id="qBg" x1="0" y1="0" x2="1200" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A18"/>
+      <stop offset="50%" stop-color="#0E1733"/>
+      <stop offset="100%" stop-color="#080E20"/>
     </linearGradient>
     <radialGradient id="qOrb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="qOrb2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="qGlass" x1="0" y1="0" x2="1200" y2="185" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    <linearGradient id="qGlass" x1="0" y1="0" x2="1200" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
     </linearGradient>
-    <linearGradient id="qBorder" x1="0" y1="0" x2="1200" y2="185" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.75"/>
+    <linearGradient id="qBorder" x1="0" y1="0" x2="1200" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.7"/>
     </linearGradient>
-    <linearGradient id="qText" x1="150" y1="0" x2="1050" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E0F2FE"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F5D0FE"/>
+    <linearGradient id="qAccent" x1="220" y1="0" x2="980" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
     <filter id="qBlur" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="32"/>
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="qGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <clipPath id="qClip">
-      <rect width="1200" height="185" rx="22"/>
+      <rect width="1200" height="175" rx="22"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#qClip)">
-    <rect width="1200" height="185" fill="url(#qBg)"/>
+    <rect width="1200" height="175" fill="url(#qBg)"/>
     <g filter="url(#qBlur)">
-      <circle cx="220" cy="95" r="120" fill="url(#qOrb1)">
-        <animate attributeName="cx" values="220;310;220" dur="10s" repeatCount="indefinite"/>
+      <circle cx="240" cy="88" r="115" fill="url(#qOrb1)">
+        <animate attributeName="cx" values="240;290;240" dur="12s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="960" cy="95" r="130" fill="url(#qOrb2)">
-        <animate attributeName="cx" values="960;870;960" dur="11s" repeatCount="indefinite"/>
+      <circle cx="960" cy="88" r="115" fill="url(#qOrb2)">
+        <animate attributeName="cx" values="960;910;960" dur="12s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <rect x="24" y="16" width="1152" height="153" rx="20" fill="url(#qGlass)" stroke="url(#qBorder)" stroke-width="1.4"/>
-    <path d="M 24 36 Q 24 16 44 16 L 1156 16 Q 1176 16 1176 36 L 1176 74 Q 600 95 24 68 Z" fill="#FFFFFF" opacity="0.04"/>
+    <rect x="24" y="16" width="1152" height="143" rx="20" fill="url(#qGlass)" stroke="url(#qBorder)" stroke-width="1.3"/>
+    <path d="M 24 36 Q 24 16 44 16 L 1156 16 Q 1176 16 1176 36 L 1176 68 Q 600 86 24 64 Z" fill="#FFFFFF" opacity="0.035"/>
 
-    <!-- Decorative Quote Mark -->
-    <text x="64" y="84" font-family="Georgia, serif" font-size="68" font-weight="700" fill="#38BDF8" opacity="0.45">“</text>
-    <text x="1102" y="148" font-family="Georgia, serif" font-size="68" font-weight="700" fill="#C084FC" opacity="0.45">”</text>
+    <!-- Subtle Cyan-to-Violet Accent Line -->
+    <rect x="490" y="34" width="220" height="2.5" rx="1.25" fill="url(#qBorder)" opacity="0.85"/>
 
-    <!-- Primary Quote from Previous README -->
-    <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', Georgia, serif" font-size="21" font-weight="700" font-style="italic" fill="url(#qText)">
-      "Software becomes meaningful when it transforms ideas into solutions that improve people's lives."
+    <!-- Elegant Quotation Marks -->
+    <text x="86" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" fill="#22D3EE" opacity="0.45">“</text>
+    <text x="1084" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" fill="#A855F7" opacity="0.45">”</text>
+
+    <!-- Exact Personal Quote -->
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', Georgia, serif" font-size="27" font-weight="700" font-style="italic" letter-spacing="0.4" fill="url(#qAccent)" filter="url(#qGlow)">
+      My goal is big, but my determination is bigger.
     </text>
 
-    <!-- Secondary Quote from Previous README -->
-    <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="15.5" font-style="italic" fill="#CBD5E1">
-      "Turning ideas into intelligent products through AI, data, and engineering."
-    </text>
-
-    <!-- Attribution Pill -->
-    <rect x="440" y="126" width="320" height="26" rx="13" fill="#0F172A" fill-opacity="0.55" stroke="#A78BFA" stroke-opacity="0.45"/>
-    <text x="600" y="143" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#E9D5FF">
-      SOWMYA DAMODARAN J · PHILOSOPHY
+    <text x="600" y="134" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">
+      — SOWMYA DAMODARAN J
     </text>
   </g>
 </svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 103 32" width="103" height="32" fill="none" role="img" aria-label="OpenVAS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="103" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1224"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="103" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="101.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
+  <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
+    <path d="M12 2L4 5.5v6c0 5.2 3.4 9.8 8 11 4.6-1.2 8-5.8 8-11v-6L12 2zm0 4.2l5 2.2v3.2c0 3.5-2.1 6.7-5 7.8-2.9-1.1-5-4.3-5-7.8V8.4l5-2.2z" fill="#10B981"/>
+  </svg>
+  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">OpenVAS</text>
+</svg>

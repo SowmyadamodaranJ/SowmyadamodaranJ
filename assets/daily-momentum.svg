@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="1200" height="365" fill="none" role="img" aria-label="Daily Momentum - Verified GitHub Activity and Self-Reported Progress">
+  <defs>
+    <linearGradient id="dmBg" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050918"/>
+      <stop offset="50%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#0A1022"/>
+    </linearGradient>
+    <linearGradient id="dmGlass" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    </linearGradient>
+    <linearGradient id="dmRim" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="dmClip">
+      <rect width="1200" height="365" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#dmClip)">
+    <rect width="1200" height="365" fill="url(#dmBg)"/>
+    <rect x="20" y="14" width="1160" height="337" rx="20" fill="url(#dmGlass)" stroke="url(#dmRim)" stroke-width="1.4"/>
+
+    <!-- Header -->
+    <text x="50" y="46" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.1" fill="#BAE6FD">DAILY MOMENTUM · HYBRID TRACKER</text>
+    <text x="1150" y="46" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#94A3B8">Synced: 2026-12-16 08:56 IST</text>
+
+    <!-- Left Panel: Verified GitHub Activity -->
+    <rect x="44" y="64" width="540" height="252" rx="16" fill="#060D21" fill-opacity="0.6" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <rect x="64" y="80" width="182" height="22" rx="11" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.5"/>
+    <circle cx="78" cy="91" r="3.5" fill="#10B981"/>
+    <text x="89" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#A7F3D0">VERIFIED GITHUB DATA</text>
+
+    <text x="64" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">Contribution Streak</text>
+    <text x="64" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">2d current / 4d longest</text>
+
+    <text x="320" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">12-Month Calendar</text>
+    <text x="320" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">90 contributions (12m)</text>
+
+    <text x="64" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">7-Day Public Activity (Latest: Dec 15 – Dec 16, 2026)</text>
+    <text x="64" y="200" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">6 verified contributions in last 7 days</text>
+
+    <text x="64" y="232" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#7DD3FC">Recently Updated Repositories</text>
+    <text x="64" y="253" font-family="'Fira Code', monospace" font-size="11.5" fill="#CBD5E1">• SowmyadamodaranJ (Markdown · 2026-12-16)</text>
+    <text x="64" y="273" font-family="'Fira Code', monospace" font-size="11.5" fill="#CBD5E1">• MLOPS (HTML · 2026-10-03)</text>
+    <text x="64" y="293" font-family="'Fira Code', monospace" font-size="11.5" fill="#CBD5E1">• DecisionIQ_Industry (Python · 2026-08-22)</text>
+
+    <!-- Right Panel: Self-Reported Check-In -->
+    <rect x="616" y="64" width="540" height="252" rx="16" fill="#060D21" fill-opacity="0.6" stroke="#A855F7" stroke-opacity="0.38"/>
+    <rect x="636" y="80" width="198" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.18" stroke="#C084FC" stroke-opacity="0.5"/>
+    <circle cx="650" cy="91" r="3.5" fill="#C084FC"/>
+    <text x="661" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#E9D5FF">SELF-REPORTED CHECK-IN</text>
+    <text x="1136" y="95" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#94A3B8">Date: 2026-12-16</text>
+
+    <text x="636" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Problems Solved</text>
+    <text x="636" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Not logged</text>
+
+    <text x="880" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Learning Time</text>
+    <text x="880" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Not logged</text>
+
+    <text x="636" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Learning Topics</text>
+    <text x="636" y="199" font-family="'Segoe UI', sans-serif" font-size="13" fill="#E2E8F0">Agentic AI Systems, MLOps &amp; Explainable AI, SVG Motion &amp; GitHub…</text>
+
+    <text x="636" y="228" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#C4B5FD">Project Milestone &amp; Creative Work</text>
+    <text x="636" y="247" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Refined GitHub profile with Streak Pulse and Daily Momentum aut…</text>
+    <text x="636" y="266" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Liquid-glass SVG system &amp; standardised technology stack badges</text>
+
+    <text x="636" y="295" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#67E8F9">Next Priority: <tspan fill="#E2E8F0" font-weight="500">Log today&#x27;s problem-solving check-in and continue M…</tspan></text>
+
+    <!-- Transparency Footer -->
+    <text x="600" y="338" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#64748B">
+      Verified GitHub metrics (left) are fetched automatically; personal check-ins (right) are self-reported in data/daily-progress.json.
+    </text>
+  </g>
+</svg>

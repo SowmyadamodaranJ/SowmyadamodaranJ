@@ -1,0 +1,50 @@
+name: Daily Momentum & Streak Pulse
+
+on:
+  schedule:
+    # 8:30 PM IST = 15:00 UTC daily
+    - cron: "0 15 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/daily-progress.json"
+      - "scripts/generate_daily_momentum.py"
+      - ".github/workflows/daily-momentum.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-momentum:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Streak Pulse, Daily Momentum SVG, and Weekly Review
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_daily_momentum.py
+
+      - name: Validate generated SVGs
+        run: |
+          python -c "import xml.etree.ElementTree as ET; [ET.parse(p) for p in ['assets/streak-pulse.svg', 'assets/daily-momentum.svg']]"
+
+      - name: Commit updated assets and weekly review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak-pulse.svg assets/daily-momentum.svg data/weekly-review.md
+          if git diff --cached --quiet; then
+            echo "No momentum changes to commit."
+          else
+            git commit -m "chore: refresh Daily Momentum & Streak Pulse"
+            git push
+          fi

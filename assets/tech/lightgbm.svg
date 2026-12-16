@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 32" width="110" height="32" fill="none" role="img" aria-label="LightGBM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="110" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1224"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="110" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="108.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
+  <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
+    <path d="M12 2C7 5.5 4.5 9.8 4.5 14.2 4.5 18.5 7.8 22 12 22s7.5-3.5 7.5-7.8C19.5 9.8 17 5.5 12 2zm0 4.2l3.8 6.8H12V6.2zm-1 8.8v4.7c-2.5-.5-4.3-2.6-4.3-5.2 0-1.6.6-3.3 1.7-5L11 15z" fill="#10B981"/>
+  </svg>
+  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">LightGBM</text>
+</svg>
