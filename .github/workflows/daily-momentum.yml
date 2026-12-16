@@ -10,6 +10,7 @@ on:
     paths:
       - "data/daily-progress.json"
       - "scripts/generate_daily_momentum.py"
+      - "tests/test_daily_momentum.py"
       - ".github/workflows/daily-momentum.yml"
   workflow_dispatch:
 
@@ -20,7 +21,7 @@ jobs:
   update-momentum:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -28,23 +29,30 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Streak Pulse, Daily Momentum SVG, and Weekly Review
+      - name: Run Daily Momentum unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate daily-progress.json schema
+        run: |
+          python -c "import pathlib, sys; sys.path.insert(0, 'scripts'); import generate_daily_momentum as g; g.load_daily_progress(pathlib.Path('data/daily-progress.json'))"
+
+      - name: Fetch live GitHub, LeetCode & CodeChef data and generate SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_daily_momentum.py
 
-      - name: Validate generated SVGs
+      - name: Validate generated SVGs and JSON
         run: |
-          python -c "import xml.etree.ElementTree as ET; [ET.parse(p) for p in ['assets/streak-pulse.svg', 'assets/daily-momentum.svg']]"
+          python -c "import json, xml.etree.ElementTree as ET; json.load(open('data/daily-progress.json', encoding='utf-8')); [ET.parse(p) for p in ['assets/streak-pulse.svg', 'assets/daily-momentum.svg', 'assets/coding-profiles.svg']]"
 
-      - name: Commit updated assets and weekly review
+      - name: Commit generated outputs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/streak-pulse.svg assets/daily-momentum.svg data/weekly-review.md
+          git add assets/streak-pulse.svg assets/daily-momentum.svg assets/coding-profiles.svg data/weekly-review.md
           if git diff --cached --quiet; then
             echo "No momentum changes to commit."
           else
-            git commit -m "chore: refresh Daily Momentum & Streak Pulse"
+            git commit -m "chore: refresh SD live profile stats & Daily Momentum"
             git push
           fi

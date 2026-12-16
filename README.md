@@ -1,14 +1,15 @@
 <!--
-  GITHUB PROFILE: SOWMYA DAMODARAN J
-  Theme: Multi-Color Aurora & Liquid Glass
+  GITHUB PROFILE: SD (SowmyadamodaranJ)
+  Identity: SD — AI · Software Engineering · Creative Technology
+  Theme: White & Blue Liquid Glass
 -->
 
 <p align="center">
-  <img src="assets/hero-liquid-glass.svg" width="100%" alt="Sowmya Damodaran J - Liquid Glass Hero Banner"/>
+  <img src="assets/hero-liquid-glass.svg" width="100%" alt="SD — AI, Software Engineering, and Creative Technology"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=AI+Engineer+in+Progress+%E2%80%A2+Agentic+AI+Explorer;Building+Intelligent+Products+That+Solve+Real+Problems;5x+National+Hackathon+Finalist+%7C+600%2B+Problems+Solved;Developer+%E2%80%A2+Creative+Designer+%E2%80%A2+Problem+Solver" alt="Animated introduction tagline"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=SD+%E2%80%A2+AI+%26+Machine+Learning+Enthusiast;Aspiring+AI+%26+Agentic+AI+Engineer;Full-Stack+Developer+%26+Project+Builder;Creative+Designer+%E2%80%A2+Posters+%26+Visual+Storytelling" alt="SD introduction tagline"/>
 </p>
 
 <p align="center">
@@ -21,51 +22,44 @@
 
 ---
 
-## 👋 About Me
+## 👋 About SD
 
 <table>
 <tr>
-<td width="36%" align="center" valign="middle">
-  <img src="assets/profile-photo.png" width="235" alt="Sowmya Damodaran J portrait"/>
+<td width="35%" align="center" valign="middle">
+  <img src="assets/profile-photo.png" width="235" alt="SD portrait"/>
   <br/><br/>
-  <strong>CREATIVE THINKER</strong><br/>
-  <sub>Developer · Designer · Problem Solver</sub><br/><br/>
-  <sub><code>5x Hack Finalist</code> · <code>600+ DSA Solved</code></sub>
+  <strong>SD</strong><br/>
+  <sub>AI · Software Engineering · Creative Technology</sub><br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&label=Profile+Views&color=2563EB&style=flat-square" alt="Profile Views"/>
 </td>
-<td width="64%" valign="middle">
+<td width="65%" valign="middle">
 
-### Hey, I'm Sowmya!
+I'm **SD** — a third-year Information Technology student interested in building intelligent systems and turning ideas into practical technology.
 
-An Information Technology undergraduate at **Chennai Institute of Technology**, focused on Artificial Intelligence, intelligent software systems, and creative visual design.
+My interests span **Artificial Intelligence**, **Machine Learning**, **Agentic AI**, and **Full-Stack Development**. I enjoy exploring how technology works, experimenting with new tools, and developing projects that solve meaningful problems.
 
-- 🤖 **AI & Agentic Systems** — Exploring Machine Learning, LLMs, and multi-agent architectures.
-- 🧠 **Applied Intelligence** — Building explainable ML models (`SHAP`, `MLflow`) and decision-support tools.
-- 💻 **Full-Stack Engineering** — Shipping end-to-end applications with `FastAPI`, `React`, `Next.js`, and `Flutter`.
-- 🎨 **Creative Technology** — Designing posters, UI layouts, and visual communication in Canva and Adobe Express.
-- 🚀 **Consistent Builder** — Turning ideas into working products and hackathon prototypes.
+Beyond coding, I enjoy **creative design**, **poster creation**, and **visual storytelling** using Canva and Adobe Express. I believe in continuous learning, building through experimentation, and making every project an opportunity to improve.
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&label=Profile+Views&color=06B6D4&style=flat-square" alt="Profile Views"/>
+| Education | Career Direction |
+| :--- | :--- |
+| **B.Tech — Information Technology**<br/>Chennai Institute of Technology<br/>`2024–2028` · Third Year | **AI Engineer** · **Agentic AI Engineer**<br/>Complementary: Full-Stack Development<br/>Creative: Visual & Poster Design |
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/activity-status-glass.svg" width="100%" alt="Live Activity Status HUD"/>
-</p>
-
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Interests & Skills
+
+> **Proficiency note:** Core problem-solving and project work center on `Python`, `Java`, `React`, `TypeScript`, and applied ML tooling; `SQL` (foundational) and specialized security/cloud tools are used in project and lab contexts.
 
 **Programming**
 
 <p>
   <img src="assets/tech/python.svg" height="32" alt="Python"/>
   <img src="assets/tech/java.svg" height="32" alt="Java"/>
-  <img src="assets/tech/typescript.svg" height="32" alt="TypeScript"/>
   <img src="assets/tech/sql.svg" height="32" alt="SQL"/>
 </p>
 
@@ -84,6 +78,7 @@ An Information Technology undergraduate at **Chennai Institute of Technology**, 
 <p>
   <img src="assets/tech/react.svg" height="32" alt="React"/>
   <img src="assets/tech/nextjs.svg" height="32" alt="Next.js"/>
+  <img src="assets/tech/typescript.svg" height="32" alt="TypeScript"/>
   <img src="assets/tech/flutter.svg" height="32" alt="Flutter"/>
   <img src="assets/tech/tailwindcss.svg" height="32" alt="Tailwind CSS"/>
   <img src="assets/tech/fastapi.svg" height="32" alt="FastAPI"/>
@@ -101,13 +96,23 @@ An Information Technology undergraduate at **Chennai Institute of Technology**, 
   <img src="assets/tech/mlflow.svg" height="32" alt="MLflow"/>
 </p>
 
-**Cybersecurity**
+**Cybersecurity (Lab & Project Tooling)**
 
 <p>
   <img src="assets/tech/nmap.svg" height="32" alt="Nmap"/>
   <img src="assets/tech/wireshark.svg" height="32" alt="Wireshark"/>
   <img src="assets/tech/burp-suite.svg" height="32" alt="Burp Suite"/>
   <img src="assets/tech/openvas.svg" height="32" alt="OpenVAS"/>
+</p>
+
+**Creative Tools**
+
+<p>
+  <img src="assets/tech/canva.svg" height="32" alt="Canva"/>
+  <img src="assets/tech/adobe-express.svg" height="32" alt="Adobe Express"/>
+  <img src="assets/tech/poster-design.svg" height="32" alt="Poster Design"/>
+  <img src="assets/tech/visual-editing.svg" height="32" alt="Visual Editing"/>
+  <img src="assets/tech/creative-design.svg" height="32" alt="Creative Design"/>
 </p>
 
 ---
@@ -118,48 +123,39 @@ An Information Technology undergraduate at **Chennai Institute of Technology**, 
 <tr>
 <td width="50%" valign="top">
 
-### 🏭 01 · Smart Factory Predictive Maintenance
-`ML & MLOps` · `Active`
+### 🏭 Smart Factory Predictive Maintenance
+**Status:** `Engineering & ML Implementation`
 
-An ML-powered predictive maintenance system designed to identify potential equipment failures early and support proactive industrial decisions.
-
-`Python` · `XGBoost` · `MLflow` · `SHAP` · `FastAPI`
+- **Problem Addressed:** Detecting industrial machinery component failure risks early from multi-source telemetry, error, and maintenance logs.
+- **What SD Built:** End-to-end ML pipeline with data cleaning, lag/rolling feature engineering, chronological train/test splitting, `XGBoost` model comparison, `MLflow` experiment tracking, `SHAP` explainability, and risk-based decision support.
+- **Technologies:** `Python` · `XGBoost` · `MLflow` · `SHAP` · `Docker`
+- **Repository:** [SowmyadamodaranJ/MLOPS](https://github.com/SowmyadamodaranJ/MLOPS)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎙️ 02 · Mentora — AI Interview Coach
-`Full-Stack AI` · `Live`
+### 🎙️ Mentora — AI Interview Coach
+**Status:** `Live Web Application`
 
-An AI-powered interview preparation platform featuring mock interviews, speech recognition, structured feedback, confidence insights, and performance analytics.
-
-`AI Integration` · `Speech Recognition` · `Full Stack` · `Analytics`
-
-🔗 [Launch Mentora](https://mentora-by-damo.vercel.app/)
+- **Problem Addressed:** Helping candidates practice structured interviews with measurable feedback and progress tracking.
+- **What SD Built:** Full-stack web app with authentication (`Supabase`), mock interview session flow, speech-recognition and facial-expression analysis modules, confidence analytics (`Recharts`), feedback view, interview history, and dashboard.
+- **Technologies:** `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Recharts`
+- **Links:** [Live Demo](https://mentora-by-damo.vercel.app/) · [Source Repository](https://github.com/SowmyadamodaranJ/Mentora)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🌾 03 · HarvestOps — Intelligent AgTech
-`Decision Support` · `Active`
+### 🌾 HarvestOps — AgTech
+**Status:** `Prototype & Concept Exploration`
 
-A post-harvest decision-support platform designed to help farmers evaluate selling, storage, and mandi-market options with intelligent insights.
-
-`FastAPI` · `React` · `AI Integration` · `Market Intelligence`
-
-</td>
-<td width="50%" valign="top">
-
-### ✨ 04 · Creative & Agentic Experiments
-`R&D Lab` · `Continuous`
-
-Ongoing explorations across multi-agent orchestration, LLM tooling, cybersecurity analysis, and interactive UI/visual design prototypes.
-
-`Agentic AI` · `Gemini API` · `Claude API` · `Creative Tech`
-
-🔗 [Explore All Repositories](https://github.com/SowmyadamodaranJ?tab=repositories)
+- **Problem Addressed:** Supporting post-harvest decisions for farmers evaluating whether to sell immediately or store produce across local markets.
+- **What SD Built / Designed:**
+  - *Implemented prototype:* Farmer-oriented Progressive Web App (PWA) workflow, `SELL / STORE` decision-support views, mandi information, and smart market-price comparison cards.
+  - *Planned / concept:* Automated SMS and WhatsApp communication alerts.
+- **Technologies:** `React` · `FastAPI` · `PWA` · `Market Intelligence`
+- **Repository:** Private / Prototype in progress
 
 </td>
 </tr>
@@ -167,15 +163,27 @@ Ongoing explorations across multi-agent orchestration, LLM tooling, cybersecurit
 
 ---
 
-## 🔥 GitHub Statistics & Streak Pulse
+## 🧭 Current Focus
 
 <p align="center">
-  <img src="assets/streak-pulse.svg" width="100%" alt="Streak Pulse - Verified GitHub Contribution Streak and Heatmap"/>
+  <img src="assets/activity-status-glass.svg" width="100%" alt="SD Current Focus — Curated Snapshot"/>
 </p>
 
+---
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&icon_color=A855F7&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=E2E8F0" alt="Most used languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&hide_border=true&bg_color=07142B&title_color=FFFFFF&icon_color=38BDF8&text_color=E0F2FE&rank_icon=github" alt="SD GitHub statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&hide_border=true&bg_color=07142B&title_color=FFFFFF&text_color=E0F2FE" alt="SD most used languages"/>
+</p>
+
+---
+
+## 🔥 Streak Pulse
+
+<p align="center">
+  <img src="assets/streak-pulse.svg" width="100%" alt="SD Streak Pulse — Verified GitHub Contribution Streak and Heatmap"/>
 </p>
 
 ---
@@ -183,11 +191,11 @@ Ongoing explorations across multi-agent orchestration, LLM tooling, cybersecurit
 ## 📈 Daily Momentum
 
 <p align="center">
-  <img src="assets/daily-momentum.svg" width="100%" alt="Daily Momentum - Verified GitHub Activity and Self-Reported Check-In"/>
+  <img src="assets/daily-momentum.svg" width="100%" alt="SD Daily Momentum — Verified GitHub Activity and Self-Reported Check-In"/>
 </p>
 
 <p align="center">
-  <sub>Automated daily at 8:30 PM IST via GitHub Actions · <a href="data/weekly-review.md">View Weekly Review</a> · <a href="data/daily-progress.json">Daily Check-In Log</a></sub>
+  <sub>Automated daily at ~8:30 PM IST via GitHub Actions · <a href="data/weekly-review.md">Weekly Review</a> · <a href="data/daily-progress.json">Daily Check-In Log</a></sub>
 </p>
 
 ---
@@ -195,34 +203,46 @@ Ongoing explorations across multi-agent orchestration, LLM tooling, cybersecurit
 ## 🏆 Coding Profiles & Achievements
 
 <p align="center">
-  <img width="72%" src="https://leetcard.jacoblin.cool/Sowmya_damodaran?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Consistency Heatmap"/>
+  <img src="assets/coding-profiles.svg" width="100%" alt="SD Animated Coding Profiles — GitHub, LeetCode, and CodeChef"/>
 </p>
 
-- 🏆 **5-time national-level hackathon finalist**
-- 💻 **600+ coding problems solved** across LeetCode & competitive programming platforms
-- 🔐 Internship exposure in **Cybersecurity**
-- ☁️ Internship exposure in **Cloud Computing**
-- 🌐 Internship exposure in **Full-Stack Development**
+<p align="center">
+  <img width="72%" src="https://leetcard.jacoblin.cool/Sowmya_damodaran?theme=nord&font=Fira%20Code&ext=heatmap" alt="SD Animated LeetCode Stats and Heatmap"/>
+</p>
 
-**Certifications & Learning:**
-`Introduction to Modern AI` · `Introduction to Large Language Models` · `Anthropic Courses` · `Introduction to Data Science` · `AWS Cloud Essentials` · `Introduction to Cybersecurity` · `Introduction to IoT and Digital Transformation`
+- 💻 **LeetCode ([Sowmya_damodaran](https://leetcode.com/u/Sowmya_damodaran/)) & CodeChef ([damodaran_2007](https://www.codechef.com/users/damodaran_2007)):** Live verified stats synced automatically into the animated Coding Profiles card above (`656` combined verified problems solved across LeetCode & CodeChef at last sync).
+- 📝 **Hackathons (Self-reported):** `5× national-level hackathon finalist` (self-reported).
 
 ---
 
-## 🎨 Creative Skills
+## 📜 Certifications
 
-Technology isn't the only way I express ideas—I also enjoy designing and communicating visually.
+> Topic list preserved from prior profile records; credential IDs, completion dates, and verification links are omitted where not stored in this repository.
 
-| Creative Area | Tools & Focus |
+| Certification Topic | Focus Area |
 | :--- | :--- |
-| **Graphic Design** | Canva — digital creatives and layouts |
-| **Digital Content Creation** | Adobe Express — social and promotional visuals |
-| **Poster Design** | Event posters, typography, and composition |
-| **Visual Storytelling** | Clean hierarchy, color contrast, and presentation design |
+| **Introduction to Modern AI** | Artificial Intelligence fundamentals |
+| **AWS Cloud Essentials** | Cloud computing basics (AWS) |
+| **Introduction to Data Science** | Data analysis & foundational ML workflows |
+| **Introduction to Cyber Security** | Security fundamentals & threat awareness |
+| **Introduction to IoT** | Connected devices & digital systems |
 
 ---
 
-## 💎 Quote
+## 🎨 Creative Design Skills
+
+Beyond software engineering, **SD** designs and communicates visually through clean layout, contrast, and typography.
+
+| Creative Capability | Tools & Application |
+| :--- | :--- |
+| **Canva** | Event posters, visual layouts, and promotional graphics |
+| **Adobe Express** | Rapid digital content creation and visual assets |
+| **Poster Design** | Typographic hierarchy and balanced composition |
+| **Visual Editing & Creative Design** | Presentation decks, graphics, and UI aesthetics |
+
+---
+
+## 💎 Personal Quote
 
 <p align="center">
   <img src="assets/quote-glass.svg" width="100%" alt="My goal is big, but my determination is bigger."/>
@@ -230,7 +250,7 @@ Technology isn't the only way I express ideas—I also enjoy designing and commu
 
 ---
 
-## 🌐 Connect
+## 🌐 Social Links
 
 <p align="center">
   ⌘ <a href="https://github.com/SowmyadamodaranJ">GitHub</a> &nbsp;·&nbsp;
@@ -241,5 +261,5 @@ Technology isn't the only way I express ideas—I also enjoy designing and commu
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,33:2563EB,66:8B5CF6,100:A855F7&height=100&section=footer" width="100%" alt="Aurora footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:041026,50:1D4ED8,100:60A5FA&height=95&section=footer&text=SD%20%E2%80%A2%20AI%20%C2%B7%20Software%20Engineering%20%C2%B7%20Creative%20Technology&fontColor=ffffff&fontSize=15" width="100%" alt="SD footer wave"/>
 </p>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 32" width="148" height="32" fill="none" role="img" aria-label="Adobe Express">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="148" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061533"/>
+      <stop offset="100%" stop-color="#0E295E"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="148" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="146.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
+  <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
+    <path d="M13.9 4H20v16l-6.1-16zM10.1 4H4v16l6.1-16zM12 10.1L15.8 20h-2.5l-1.1-3H9.6l2.4-6.9z" fill="#FFFFFF"/>
+  </svg>
+  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Adobe Express</text>
+</svg>

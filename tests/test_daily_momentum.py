@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit and validation tests for the Daily Momentum & Streak Pulse generator."""
+"""Unit and regression tests for SD's Daily Momentum, Streak Pulse & Coding Profiles generator."""
 
 from __future__ import annotations
 
@@ -32,6 +32,7 @@ class DailyMomentumTests(unittest.TestCase):
         self.assertEqual(res["current_streak"], 3)
         self.assertEqual(res["longest_streak"], 3)
         self.assertEqual(res["active_days"], 6)
+        self.assertFalse(res["is_stale"])
 
     def test_compute_streaks_active_yesterday_still_alive(self) -> None:
         days = [
@@ -42,9 +43,12 @@ class DailyMomentumTests(unittest.TestCase):
         res = gdm.compute_streaks(days, reference_date=dt.date(2026, 12, 16))
         self.assertEqual(res["current_streak"], 2)
         self.assertEqual(res["longest_streak"], 2)
+        self.assertFalse(res["is_stale"])
 
-    def test_compute_streaks_broken(self) -> None:
+    def test_compute_streaks_broken_and_missing_days(self) -> None:
         days = [
+            {"date": "2026-12-10", "count": 3, "level": 2},
+            {"date": "2026-12-11", "count": 2, "level": 1},
             {"date": "2026-12-13", "count": 5, "level": 3},
             {"date": "2026-12-14", "count": 4, "level": 2},
             {"date": "2026-12-15", "count": 0, "level": 0},
@@ -53,6 +57,43 @@ class DailyMomentumTests(unittest.TestCase):
         res = gdm.compute_streaks(days, reference_date=dt.date(2026, 12, 16))
         self.assertEqual(res["current_streak"], 0)
         self.assertEqual(res["longest_streak"], 2)
+
+    def test_compute_streaks_stale_calendar_not_reported_active(self) -> None:
+        days = [
+            {"date": "2026-12-10", "count": 3, "level": 2},
+            {"date": "2026-12-11", "count": 4, "level": 2},
+            {"date": "2026-12-12", "count": 5, "level": 3},
+        ]
+        res = gdm.compute_streaks(days, reference_date=dt.date(2026, 12, 16))
+        self.assertTrue(res["is_stale"])
+        self.assertEqual(res["current_streak"], 0)
+        self.assertIn("Stale calendar", res["current_range"])
+        self.assertEqual(res["longest_streak"], 3)
+
+    def test_parse_leetcard_and_codechef(self) -> None:
+        lc_sample = (
+            '<text id="ranking">#436627</text>'
+            '<text id="total-solved-text">342</text>'
+            '<text id="easy-solved-count">226 / 980</text>'
+            '<text id="medium-solved-count">110 / 2162</text>'
+            '<text id="hard-solved-count">6 / 1001</text>'
+        )
+        lc = gdm.parse_leetcard_svg(lc_sample)
+        self.assertEqual(lc["total_solved"], 342)
+        self.assertEqual(lc["easy"], (226, 980))
+        self.assertEqual(lc["rank"], "#436627")
+
+        cc_sample = (
+            '<div class="rating-number"> 902 </div>'
+            '<span class="rating-star"><span>&#9733;</span></span>'
+            '<h3>Total Problems Solved: 314</h3>'
+            '<small>(Highest Rating 903)</small>'
+        )
+        cc = gdm.parse_codechef_html(cc_sample)
+        self.assertEqual(cc["rating"], 902)
+        self.assertEqual(cc["highest_rating"], 903)
+        self.assertEqual(cc["problems_solved"], 314)
+        self.assertEqual(cc["stars"], "1★")
 
     def test_graceful_unavailable_render(self) -> None:
         cal_unavail = {
@@ -65,47 +106,83 @@ class DailyMomentumTests(unittest.TestCase):
             "longest_streak": None,
             "longest_range": "Data unavailable",
             "active_days": None,
+            "latest_date": None,
+            "is_stale": True,
         }
         act_unavail = {
             "status": "unavailable",
             "events_7d": None,
-            "commits_7d": None,
+            "observed_commits_7d": None,
             "last_event_ist": "Unavailable",
             "recent_repos": [],
         }
+        lc_unavail = {"status": "unavailable", "username": "Sowmya_damodaran", "rank": "Unavailable", "total_solved": None}
+        cc_unavail = {"status": "unavailable", "username": "damodaran_2007", "rating": None, "highest_rating": None, "problems_solved": None, "stars": "Unavailable"}
         progress = {"entries": []}
         with tempfile.TemporaryDirectory() as tmp:
             sp = Path(tmp) / "streak-pulse.svg"
             dm = Path(tmp) / "daily-momentum.svg"
+            cp = Path(tmp) / "coding-profiles.svg"
             wr = Path(tmp) / "weekly-review.md"
             gdm.render_streak_pulse_svg(cal_unavail, sp)
             gdm.render_daily_momentum_svg(cal_unavail, act_unavail, progress, dm)
+            gdm.render_coding_profiles_svg(cal_unavail, lc_unavail, cc_unavail, cp)
             gdm.render_weekly_review_md(cal_unavail, act_unavail, progress, wr)
 
             ET.parse(sp)
             ET.parse(dm)
+            ET.parse(cp)
             self.assertIn("--", sp.read_text(encoding="utf-8"))
             self.assertIn("Unavailable", dm.read_text(encoding="utf-8"))
+            self.assertIn("SD · CODING PROFILES", cp.read_text(encoding="utf-8"))
             self.assertIn("Weekly Momentum Review", wr.read_text(encoding="utf-8"))
 
-    def test_load_daily_progress_preserves_and_deduplicates(self) -> None:
+    def test_duplicate_date_latest_valid_entry_wins(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / "progress.json"
             p.write_text(
                 json.dumps(
                     {
+                        "profile": {"github_username": "SowmyadamodaranJ", "timezone": "Asia/Kolkata"},
                         "entries": [
-                            {"date": "2026-12-15", "coding_problems_solved": 3},
-                            {"date": "2026-12-14", "coding_problems_solved": 2},
-                            {"date": "2026-12-15", "coding_problems_solved": 99},
-                        ]
+                            {"date": "2026-12-15", "coding_problems_solved": 3, "learning_minutes": 45},
+                            {"date": "2026-12-14", "coding_problems_solved": 2, "learning_minutes": 30},
+                            {"date": "2026-12-15", "coding_problems_solved": 7, "learning_minutes": 90},
+                            {"date": "2026-12-15", "coding_problems_solved": -5},
+                        ],
                     }
                 ),
                 encoding="utf-8",
             )
             loaded = gdm.load_daily_progress(p)
             self.assertEqual([e["date"] for e in loaded["entries"]], ["2026-12-14", "2026-12-15"])
-            self.assertEqual(loaded["entries"][1]["coding_problems_solved"], 3)
+            self.assertEqual(loaded["entries"][1]["coding_problems_solved"], 7)
+            self.assertEqual(loaded["entries"][1]["learning_minutes"], 90)
+
+    def test_schema_validation_rejects_invalid_entries_only(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "progress.json"
+            p.write_text(
+                json.dumps(
+                    {
+                        "entries": [
+                            {"date": "not-a-date", "coding_problems_solved": 1},
+                            {"date": "2026-12-16", "coding_problems_solved": True},
+                            {"date": "2026-12-16", "learning_topics": "not-a-list"},
+                            {"date": "2026-12-16", "coding_problems_solved": 4, "learning_topics": ["LLMs"]},
+                        ]
+                    }
+                ),
+                encoding="utf-8",
+            )
+            loaded = gdm.load_daily_progress(p)
+            self.assertEqual(len(loaded["entries"]), 1)
+            self.assertEqual(loaded["entries"][0]["coding_problems_solved"], 4)
+            self.assertEqual(loaded["entries"][0]["learning_topics"], ["LLMs"])
+
+    def test_timezone_ist_offset(self) -> None:
+        now = gdm.get_local_now("Asia/Kolkata")
+        self.assertEqual(now.utcoffset(), dt.timedelta(hours=5, minutes=30))
 
 
 if __name__ == "__main__":

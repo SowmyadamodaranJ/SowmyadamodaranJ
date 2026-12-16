@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 32" width="86" height="32" fill="none" role="img" aria-label="Git">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="86" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1224"/>
-      <stop offset="100%" stop-color="#111C38"/>
+      <stop offset="0%" stop-color="#061533"/>
+      <stop offset="100%" stop-color="#0E295E"/>
     </linearGradient>
     <linearGradient id="rim" x1="0" y1="0" x2="86" y2="32" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F97316" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.35"/>
     </linearGradient>
   </defs>
   <rect x="0.75" y="0.75" width="84.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
   <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
-    <path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#F97316"/>
+    <path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#FFFFFF"/>
   </svg>
   <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Git</text>
 </svg>

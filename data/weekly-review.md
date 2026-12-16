@@ -1,25 +1,27 @@
-# Weekly Momentum Review
+# SD — Weekly Momentum Review
 
-_Last generated: 2026-12-16 09:06 IST_
+_Last generated: 2026-12-16 09:45 IST_
 
-## 1. Verified Public GitHub Activity
+## 1. Verified Public Platform Activity
 
-- **Source:** GitHub GraphQL API
-- **Current Streak:** 2 day(s) (Dec 15 – Dec 16, 2026)
-- **Longest Streak:** 4 day(s) (Jun 18 – Jun 21, 2026)
-- **Last 7 Days Contributions:** 7
-- **Total Contributions (12 months):** 91 across 26 active days
-- **Last 7 Days Public Events:** 0 events · 0 commits
-- **Latest Public Event Feed:** None
+- **GitHub Contribution Source:** GitHub Public Calendar (through `2026-12-16`)
+- **GitHub Current Streak:** 2 day(s) (Dec 15 – Dec 16, 2026)
+- **GitHub Longest Streak:** 4 day(s) (Jun 18 – Jun 21, 2026)
+- **GitHub Last 7 Days Contributions (Calendar):** 9
+- **GitHub Total Contributions (12 months):** 93 across 26 active days
+- **LeetCode (`Sowmya_damodaran`):** 342 solved (Easy 226, Medium 110, Hard 6 · Rank #436627)
+- **CodeChef (`damodaran_2007`):** 314 solved · Rating 902 (Highest 903 · Unrated)
+- **Recent Public Events (GitHub Events API limited window):** 0 events · 0 observed commits
+- **Latest Event in Public Feed:** None in recent feed
 
-**Recently Pushed Repositories:**
+**Recent Repository Activity:**
 - `SowmyadamodaranJ` (Python, pushed `2026-12-16`)
 - `MLOPS` (HTML, pushed `2026-10-03`)
 - `DecisionIQ_Industry` (Python, pushed `2026-08-22`)
 
 ## 2. Self-Reported Daily Check-Ins (Last 7 Logged Entries)
 
-> Note: The entries below are personally recorded in `data/daily-progress.json` and kept separate from verified GitHub activity.
+> Note: The entries below are personally recorded in `data/daily-progress.json` and kept strictly separate from verified platform activity.
 
 | Date | Problems Solved | Learning Time | Topics | Milestone | Creative Work | Next Priority |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
