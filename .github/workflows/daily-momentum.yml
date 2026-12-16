@@ -29,12 +29,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run Daily Momentum unit tests
+      - name: Run unit and profile content tests
         run: python -m unittest discover -s tests -v
 
-      - name: Validate daily-progress.json schema
-        run: |
-          python -c "import pathlib, sys; sys.path.insert(0, 'scripts'); import generate_daily_momentum as g; g.load_daily_progress(pathlib.Path('data/daily-progress.json'))"
+      - name: Validate profile structure, JSON schemas, and SVGs
+        run: python scripts/validate_profile.py
 
       - name: Fetch live GitHub, LeetCode & CodeChef data and generate SVGs
         env:

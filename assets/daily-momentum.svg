@@ -1,53 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="1200" height="365" fill="none" role="img" aria-label="SD Daily Momentum — Verified GitHub Activity and Self-Reported Progress">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" fill="none" role="img" aria-label="SD Daily Momentum — Recent GitHub Activity and Self-Reported Check-In">
   <defs>
-    <linearGradient id="dmBg" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmBg" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#041026"/>
       <stop offset="50%" stop-color="#0B224D"/>
       <stop offset="100%" stop-color="#081A3D"/>
     </linearGradient>
-    <linearGradient id="dmGlass" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmGlass" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.035"/>
     </linearGradient>
-    <linearGradient id="dmRim" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmRim" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
     </linearGradient>
     <clipPath id="dmClip">
-      <rect width="1200" height="365" rx="22"/>
+      <rect width="1200" height="350" rx="22"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#dmClip)">
-    <rect width="1200" height="365" fill="url(#dmBg)"/>
-    <rect x="20" y="14" width="1160" height="337" rx="20" fill="url(#dmGlass)" stroke="url(#dmRim)" stroke-width="1.4"/>
+    <rect width="1200" height="350" fill="url(#dmBg)"/>
+    <rect x="20" y="14" width="1160" height="322" rx="20" fill="url(#dmGlass)" stroke="url(#dmRim)" stroke-width="1.4"/>
 
     <text x="50" y="46" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.1" fill="#FFFFFF">SD · DAILY MOMENTUM</text>
-    <text x="1150" y="46" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">Synced: 2026-12-16 09:57 IST</text>
+    <text x="1150" y="46" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">Synced: 2026-12-16 19:02 IST</text>
 
-    <!-- Left Panel: Verified GitHub Activity -->
-    <rect x="44" y="64" width="540" height="252" rx="16" fill="#041026" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <!-- Left Panel: Recent Public Activity (non-duplicative) -->
+    <rect x="44" y="64" width="540" height="238" rx="16" fill="#041026" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.45"/>
     <rect x="64" y="80" width="188" height="22" rx="11" fill="#2563EB" fill-opacity="0.3" stroke="#93C5FD" stroke-opacity="0.6"/>
     <circle cx="78" cy="91" r="3.5" fill="#38BDF8"/>
     <text x="89" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">VERIFIED GITHUB DATA</text>
 
-    <text x="64" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Contribution Streak</text>
-    <text x="64" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">2d current / 4d longest</text>
+    <text x="64" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">7-Day Calendar Window</text>
+    <text x="64" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">11 contributions (last 7 days)</text>
 
-    <text x="320" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Contribution History (12m)</text>
-    <text x="320" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">95 contributions (12m)</text>
+    <text x="64" y="178" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Public Events · Feed Latest: Dec 16, 09:46 IST</text>
+    <text x="64" y="198" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">2 public events · 0 observed commits (feed window)</text>
 
-    <text x="64" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Public Events · Feed Latest: None in recent feed</text>
-    <text x="64" y="200" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">11 calendar contributions (7d) · 0 recent public events</text>
-
-    <text x="64" y="232" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Repository Activity</text>
-    <text x="64" y="253" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• SowmyadamodaranJ (Python · 2026-12-16)</text>
-    <text x="64" y="273" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• MLOPS (HTML · 2026-10-03)</text>
-    <text x="64" y="293" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• DecisionIQ_Industry (Python · 2026-08-22)</text>
+    <text x="64" y="226" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recently Pushed Repositories</text>
+    <text x="64" y="246" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• SowmyadamodaranJ (Python · 2026-12-16)</text>
+    <text x="64" y="265" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• MLOPS (HTML · 2026-10-03)</text>
+    <text x="64" y="284" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">• DecisionIQ_Industry (Python · 2026-08-22)</text>
 
     <!-- Right Panel: Self-Reported Check-In -->
-    <rect x="616" y="64" width="540" height="252" rx="16" fill="#041026" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.42"/>
+    <rect x="616" y="64" width="540" height="238" rx="16" fill="#041026" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.42"/>
     <rect x="636" y="80" width="198" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
     <circle cx="650" cy="91" r="3.5" fill="#FFFFFF"/>
     <text x="661" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">SELF-REPORTED CHECK-IN</text>
@@ -59,17 +56,17 @@
     <text x="880" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Time</text>
     <text x="880" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Not logged</text>
 
-    <text x="636" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Topics</text>
-    <text x="636" y="199" font-family="'Segoe UI', sans-serif" font-size="13" fill="#FFFFFF">Agentic AI Systems, MLOps &amp; Explainable AI, SVG Motion &amp; GitHub…</text>
+    <text x="636" y="176" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Topics</text>
+    <text x="636" y="195" font-family="'Segoe UI', sans-serif" font-size="13" fill="#FFFFFF">Agentic AI Systems, MLOps &amp; Explainable AI, SVG Motion &amp; GitHub…</text>
 
-    <text x="636" y="228" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Project Milestone &amp; Creative Work</text>
-    <text x="636" y="247" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#E0F2FE">• Refined GitHub profile with Streak Pulse and Daily Momentum aut…</text>
-    <text x="636" y="266" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#E0F2FE">• Liquid-glass SVG system &amp; standardised technology stack badges</text>
+    <text x="636" y="222" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Project Milestone &amp; Creative Work</text>
+    <text x="636" y="241" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E0F2FE">• Refined GitHub profile with Streak Pulse and Daily Momentum aut…</text>
+    <text x="636" y="259" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E0F2FE">• Liquid-glass SVG system &amp; standardised technology stack badges</text>
 
-    <text x="636" y="295" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Next Priority: <tspan fill="#FFFFFF" font-weight="500">Log today&#x27;s problem-solving check-in and continue M…</tspan></text>
+    <text x="636" y="286" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Next Priority: <tspan fill="#FFFFFF" font-weight="500">Log today&#x27;s problem-solving check-in and continue M…</tspan></text>
 
-    <text x="600" y="338" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" fill="#BAE6FD">
-      Verified GitHub data (left; public events reflect a recent limited API window) is kept separate from self-reported check-ins (right).
+    <text x="600" y="324" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" fill="#BAE6FD">
+      Verified GitHub activity (left; events feed covers a recent window) is kept separate from self-reported check-ins (right).
     </text>
   </g>
 </svg>

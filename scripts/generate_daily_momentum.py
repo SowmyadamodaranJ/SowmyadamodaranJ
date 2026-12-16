@@ -951,22 +951,17 @@ def render_coding_profiles_svg(
     out_path: Path,
     tz_name: str = "Asia/Kolkata",
 ) -> None:
-    """Render an animated White & Blue 3-panel Coding Profiles SVG from live verified stats."""
+    """Render consolidated animated White & Ice Blue LeetCode + CodeChef Coding Profiles SVG."""
+    del cal  # GitHub metrics live in Streak Pulse / GitHub Activity to avoid duplicate stats
     now_str = get_local_now(tz_name).strftime("%Y-%m-%d %H:%M IST")
 
-    gh_ok = cal.get("status") == "verified"
     lc_ok = lc.get("status") == "verified"
     cc_ok = cc.get("status") == "verified"
 
     combined_solved = None
     if lc_ok and cc_ok and lc.get("total_solved") is not None and cc.get("problems_solved") is not None:
         combined_solved = lc["total_solved"] + cc["problems_solved"]
-    combined_label = f"{combined_solved} VERIFIED PROBLEMS (LC + CC)" if combined_solved is not None else "LIVE CODING TELEMETRY"
-
-    # GitHub stats
-    gh_total = f"{cal['total_contributions']:,}" if gh_ok else "--"
-    gh_streak = f"{cal['current_streak']}d cur · {cal['longest_streak']}d max" if gh_ok else "Unavailable"
-    gh_active = f"{cal['active_days']} active days (12m)" if gh_ok else "Unavailable"
+    combined_label = f"{combined_solved} VERIFIED PROBLEMS (LC + CC)" if combined_solved is not None else "CODING PROFILE TELEMETRY"
 
     # LeetCode stats & animated ring/bars
     lc_total = str(lc["total_solved"]) if lc_ok else "--"
@@ -975,12 +970,12 @@ def render_coding_profiles_svg(
         e_cur, e_max = lc["easy"]
         m_cur, m_max = lc["medium"]
         h_cur, h_max = lc["hard"]
-        e_w = max(8, min(176, int((e_cur / max(1, e_max)) * 176)))
-        m_w = max(8, min(176, int((m_cur / max(1, m_max)) * 176)))
-        h_w = max(6, min(176, int((h_cur / max(1, h_max)) * 176)))
-        e_txt = f"{e_cur}/{e_max}"
-        m_txt = f"{m_cur}/{m_max}"
-        h_txt = f"{h_cur}/{h_max}"
+        e_w = max(10, min(280, int((e_cur / max(1, e_max)) * 280)))
+        m_w = max(10, min(280, int((m_cur / max(1, m_max)) * 280)))
+        h_w = max(8, min(280, int((h_cur / max(1, h_max)) * 280)))
+        e_txt = f"{e_cur} / {e_max}"
+        m_txt = f"{m_cur} / {m_max}"
+        h_txt = f"{h_cur} / {h_max}"
         ring_dash = max(18, min(210, int((lc["total_solved"] / 1000) * 214)))
     else:
         e_w = m_w = h_w = 0
@@ -991,22 +986,22 @@ def render_coding_profiles_svg(
     cc_solved = str(cc["problems_solved"]) if cc_ok and cc.get("problems_solved") is not None else "--"
     cc_rating = str(cc["rating"]) if cc_ok and cc.get("rating") is not None else "--"
     cc_peak = f"Peak {cc['highest_rating']} · {cc['stars']}" if cc_ok and cc.get("highest_rating") else "Unavailable"
-    cc_bar_w = max(20, min(296, int(((cc.get("problems_solved") or 0) / 500) * 296))) if cc_ok else 0
+    cc_bar_w = max(24, min(480, int(((cc.get("problems_solved") or 0) / 500) * 480))) if cc_ok else 0
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="1200" height="285" fill="none" role="img" aria-label="SD Animated Coding Profiles — GitHub, LeetCode, and CodeChef">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="1200" height="285" fill="none" role="img" aria-label="SD Coding and Problem-Solving — LeetCode and CodeChef">
   <defs>
     <linearGradient id="cpBg" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#041026"/>
+      <stop offset="0%" stop-color="#05132E"/>
       <stop offset="50%" stop-color="#0B224D"/>
-      <stop offset="100%" stop-color="#091D42"/>
+      <stop offset="100%" stop-color="#081A3D"/>
     </linearGradient>
     <linearGradient id="cpGlass" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
     </linearGradient>
     <linearGradient id="cpRim" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.75"/>
     </linearGradient>
     <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
@@ -1024,83 +1019,66 @@ def render_coding_profiles_svg(
     <rect x="20" y="14" width="1160" height="257" rx="20" fill="url(#cpGlass)" stroke="url(#cpRim)" stroke-width="1.4"/>
 
     <!-- Header -->
-    <text x="48" y="45" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.2" fill="#FFFFFF">SD · CODING PROFILES</text>
-    <rect x="240" y="29" width="268" height="22" rx="11" fill="#2563EB" fill-opacity="0.32" stroke="#93C5FD" stroke-opacity="0.6"/>
-    <circle cx="255" cy="40" r="3.5" fill="#FFFFFF">
+    <text x="48" y="45" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.2" fill="#FFFFFF">SD · CODING &amp; PROBLEM-SOLVING</text>
+    <rect x="315" y="29" width="276" height="22" rx="11" fill="#2563EB" fill-opacity="0.32" stroke="#93C5FD" stroke-opacity="0.6"/>
+    <circle cx="330" cy="40" r="3.5" fill="#FFFFFF">
       <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="267" y="44" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">{esc(combined_label)}</text>
+    <text x="342" y="44" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">{esc(combined_label)}</text>
     <text x="1152" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">Synced: {esc(now_str)}</text>
 
-    <!-- Panel 1: GitHub -->
+    <!-- Panel 1: LeetCode -->
     <g transform="translate(44, 66)">
-      <rect width="352" height="184" rx="16" fill="#041026" fill-opacity="0.65" stroke="#60A5FA" stroke-opacity="0.45"/>
-      <text x="22" y="30" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">GitHub</text>
-      <text x="330" y="30" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#93C5FD">@SowmyadamodaranJ</text>
-
-      <text x="22" y="76" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">{esc(gh_total)}</text>
-      <text x="22" y="96" font-family="'Segoe UI', sans-serif" font-size="12" fill="#BAE6FD">Contributions (Last 12 Months)</text>
-
-      <text x="22" y="126" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(gh_streak)}</text>
-      <text x="22" y="145" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">{esc(gh_active)}</text>
-
-      <rect x="22" y="160" width="308" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="22" y="160" width="230" height="6" rx="3" fill="url(#barBlue)">
-        <animate attributeName="width" values="120;245;230" dur="3.6s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
-    <!-- Panel 2: LeetCode -->
-    <g transform="translate(424, 66)">
-      <rect width="352" height="184" rx="16" fill="#041026" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.48"/>
-      <text x="22" y="30" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">LeetCode</text>
-      <text x="330" y="30" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">Rank {esc(lc_rank)}</text>
+      <rect width="540" height="184" rx="16" fill="#041026" fill-opacity="0.68" stroke="#FFFFFF" stroke-opacity="0.48"/>
+      <text x="24" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">LeetCode</text>
+      <text x="110" y="32" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">@Sowmya_damodaran</text>
+      <text x="516" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">Rank {esc(lc_rank)}</text>
 
       <!-- Animated Progress Ring -->
-      <circle cx="68" cy="108" r="34" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="6.5"/>
-      <circle cx="68" cy="108" r="34" stroke="#38BDF8" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="{ring_dash} 220" transform="rotate(-90 68 108)">
-        <animate attributeName="stroke-dasharray" from="0 220" to="{ring_dash} 220" dur="1.4s" fill="freeze"/>
+      <circle cx="90" cy="112" r="38" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="7"/>
+      <circle cx="90" cy="112" r="38" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-dasharray="{ring_dash} 245" transform="rotate(-90 90 112)">
+        <animate attributeName="stroke-dasharray" from="0 245" to="{ring_dash} 245" dur="1.4s" fill="freeze"/>
       </circle>
-      <text x="68" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">{esc(lc_total)}</text>
-      <text x="68" y="128" text-anchor="middle" font-family="'Fira Code', monospace" font-size="9.5" fill="#BAE6FD">SOLVED</text>
+      <text x="90" y="116" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">{esc(lc_total)}</text>
+      <text x="90" y="134" text-anchor="middle" font-family="'Fira Code', monospace" font-size="9.5" fill="#BAE6FD">SOLVED</text>
 
       <!-- Easy / Medium / Hard Animated Bars -->
-      <text x="126" y="72" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Easy</text>
-      <text x="330" y="72" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">{esc(e_txt)}</text>
-      <rect x="126" y="79" width="204" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="126" y="79" width="{e_w}" height="6" rx="3" fill="#FFFFFF">
+      <text x="166" y="72" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Easy</text>
+      <text x="516" y="72" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">{esc(e_txt)}</text>
+      <rect x="166" y="79" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="166" y="79" width="{e_w}" height="7" rx="3.5" fill="#FFFFFF">
         <animate attributeName="width" from="0" to="{e_w}" dur="1.1s" fill="freeze"/>
       </rect>
 
-      <text x="126" y="108" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#BAE6FD">Medium</text>
-      <text x="330" y="108" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">{esc(m_txt)}</text>
-      <rect x="126" y="115" width="204" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="126" y="115" width="{m_w}" height="6" rx="3" fill="#38BDF8">
+      <text x="166" y="109" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#BAE6FD">Medium</text>
+      <text x="516" y="109" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">{esc(m_txt)}</text>
+      <rect x="166" y="116" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="166" y="116" width="{m_w}" height="7" rx="3.5" fill="#38BDF8">
         <animate attributeName="width" from="0" to="{m_w}" dur="1.3s" fill="freeze"/>
       </rect>
 
-      <text x="126" y="144" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#93C5FD">Hard</text>
-      <text x="330" y="144" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">{esc(h_txt)}</text>
-      <rect x="126" y="151" width="204" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="126" y="151" width="{h_w}" height="6" rx="3" fill="#2563EB">
+      <text x="166" y="146" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Hard</text>
+      <text x="516" y="146" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">{esc(h_txt)}</text>
+      <rect x="166" y="153" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="166" y="153" width="{h_w}" height="7" rx="3.5" fill="#2563EB">
         <animate attributeName="width" from="0" to="{h_w}" dur="1.5s" fill="freeze"/>
       </rect>
     </g>
 
-    <!-- Panel 3: CodeChef -->
-    <g transform="translate(804, 66)">
-      <rect width="352" height="184" rx="16" fill="#041026" fill-opacity="0.65" stroke="#60A5FA" stroke-opacity="0.45"/>
-      <text x="22" y="30" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">CodeChef</text>
-      <text x="330" y="30" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#93C5FD">@damodaran_2007</text>
+    <!-- Panel 2: CodeChef -->
+    <g transform="translate(616, 66)">
+      <rect width="540" height="184" rx="16" fill="#041026" fill-opacity="0.68" stroke="#7DD3FC" stroke-opacity="0.48"/>
+      <text x="26" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">CodeChef</text>
+      <text x="514" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">@damodaran_2007</text>
 
-      <text x="22" y="76" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">{esc(cc_solved)}</text>
-      <text x="22" y="96" font-family="'Segoe UI', sans-serif" font-size="12" fill="#BAE6FD">Total Problems Solved</text>
+      <text x="26" y="84" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">{esc(cc_solved)}</text>
+      <text x="120" y="76" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E0F2FE">Total Problems Solved</text>
+      <text x="120" y="96" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">Verified on public CodeChef profile</text>
 
-      <text x="22" y="126" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">Rating: {esc(cc_rating)} ({esc(cc_peak)})</text>
-      <text x="22" y="145" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">Competitive Programming</text>
+      <text x="26" y="128" font-family="'Fira Code', monospace" font-size="12.5" font-weight="700" fill="#FFFFFF">Rating: {esc(cc_rating)} <tspan fill="#BAE6FD" font-weight="500">({esc(cc_peak)})</tspan></text>
 
-      <rect x="22" y="160" width="308" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="22" y="160" width="{cc_bar_w}" height="6" rx="3" fill="url(#barBlue)">
+      <rect x="26" y="152" width="488" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="26" y="152" width="{cc_bar_w}" height="7" rx="3.5" fill="url(#barBlue)">
         <animate attributeName="width" from="0" to="{cc_bar_w}" dur="1.4s" fill="freeze"/>
       </rect>
     </g>
@@ -1122,24 +1100,19 @@ def render_daily_momentum_svg(
     ist_now = get_local_now(tz_name).strftime("%Y-%m-%d %H:%M IST")
 
     gh_verified = cal.get("status") == "verified"
-    streak_txt = f"{cal['current_streak']}d current / {cal['longest_streak']}d longest" if gh_verified else "Unavailable"
-    contrib_txt = f"{cal['total_contributions']} contributions (12m)" if gh_verified else "Unavailable"
-
     act_ok = act.get("status") == "verified"
     cal_7d = sum(int(d.get("count", 0)) for d in cal.get("days", [])[-7:]) if gh_verified else None
-    if gh_verified and act_ok and (act.get("events_7d") or 0) > 0:
-        events_txt = f"{cal_7d} contributions · {act['events_7d']} recent public events ({act['observed_commits_7d']} observed commits)"
-    elif gh_verified:
-        events_txt = f"{cal_7d} calendar contributions (7d) · {act['events_7d'] if act_ok else '?'} recent public events"
-    elif act_ok:
-        events_txt = f"{act['events_7d']} recent public events · {act['observed_commits_7d']} observed commits"
+    cal_7d_txt = f"{cal_7d} contributions (last 7 days)" if cal_7d is not None else "Unavailable"
+
+    if act_ok:
+        events_txt = f"{act['events_7d']} public events · {act['observed_commits_7d']} observed commits (feed window)"
     else:
         events_txt = "Recent public activity unavailable"
 
     last_ev_txt = act.get("last_event_ist", "Unavailable")
     repos = act.get("recent_repos", [])
     repo_lines = [
-        f"• {truncate(r['name'], 26)} ({r['language']} · {r['pushed_at']})"
+        f"• {truncate(r['name'], 30)} ({r['language']} · {r['pushed_at']})"
         for r in repos[:3]
     ]
     while len(repo_lines) < 3:
@@ -1157,56 +1130,53 @@ def render_daily_momentum_svg(
     creative = (latest.get("creative_design_work") or ["Not logged"])[0]
     next_prio = latest.get("next_priority") or "Not logged"
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="1200" height="365" fill="none" role="img" aria-label="SD Daily Momentum — Verified GitHub Activity and Self-Reported Progress">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" fill="none" role="img" aria-label="SD Daily Momentum — Recent GitHub Activity and Self-Reported Check-In">
   <defs>
-    <linearGradient id="dmBg" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmBg" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#041026"/>
       <stop offset="50%" stop-color="#0B224D"/>
       <stop offset="100%" stop-color="#081A3D"/>
     </linearGradient>
-    <linearGradient id="dmGlass" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmGlass" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.035"/>
     </linearGradient>
-    <linearGradient id="dmRim" x1="0" y1="0" x2="1200" y2="365" gradientUnits="userSpaceOnUse">
+    <linearGradient id="dmRim" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
     </linearGradient>
     <clipPath id="dmClip">
-      <rect width="1200" height="365" rx="22"/>
+      <rect width="1200" height="350" rx="22"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#dmClip)">
-    <rect width="1200" height="365" fill="url(#dmBg)"/>
-    <rect x="20" y="14" width="1160" height="337" rx="20" fill="url(#dmGlass)" stroke="url(#dmRim)" stroke-width="1.4"/>
+    <rect width="1200" height="350" fill="url(#dmBg)"/>
+    <rect x="20" y="14" width="1160" height="322" rx="20" fill="url(#dmGlass)" stroke="url(#dmRim)" stroke-width="1.4"/>
 
     <text x="50" y="46" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.1" fill="#FFFFFF">SD · DAILY MOMENTUM</text>
     <text x="1150" y="46" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">Synced: {esc(ist_now)}</text>
 
-    <!-- Left Panel: Verified GitHub Activity -->
-    <rect x="44" y="64" width="540" height="252" rx="16" fill="#041026" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <!-- Left Panel: Recent Public Activity (non-duplicative) -->
+    <rect x="44" y="64" width="540" height="238" rx="16" fill="#041026" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.45"/>
     <rect x="64" y="80" width="188" height="22" rx="11" fill="#2563EB" fill-opacity="0.3" stroke="#93C5FD" stroke-opacity="0.6"/>
     <circle cx="78" cy="91" r="3.5" fill="#38BDF8"/>
     <text x="89" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">VERIFIED GITHUB DATA</text>
 
-    <text x="64" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Contribution Streak</text>
-    <text x="64" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">{esc(streak_txt)}</text>
+    <text x="64" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">7-Day Calendar Window</text>
+    <text x="64" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">{esc(cal_7d_txt)}</text>
 
-    <text x="320" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Contribution History (12m)</text>
-    <text x="320" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">{esc(contrib_txt)}</text>
+    <text x="64" y="178" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Public Events · Feed Latest: {esc(last_ev_txt)}</text>
+    <text x="64" y="198" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">{esc(truncate(events_txt, 66))}</text>
 
-    <text x="64" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Public Events · Feed Latest: {esc(last_ev_txt)}</text>
-    <text x="64" y="200" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">{esc(truncate(events_txt, 64))}</text>
-
-    <text x="64" y="232" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recent Repository Activity</text>
-    <text x="64" y="253" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[0])}</text>
-    <text x="64" y="273" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[1])}</text>
-    <text x="64" y="293" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[2])}</text>
+    <text x="64" y="226" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Recently Pushed Repositories</text>
+    <text x="64" y="246" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[0])}</text>
+    <text x="64" y="265" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[1])}</text>
+    <text x="64" y="284" font-family="'Fira Code', monospace" font-size="11.5" fill="#E0F2FE">{esc(repo_lines[2])}</text>
 
     <!-- Right Panel: Self-Reported Check-In -->
-    <rect x="616" y="64" width="540" height="252" rx="16" fill="#041026" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.42"/>
+    <rect x="616" y="64" width="540" height="238" rx="16" fill="#041026" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.42"/>
     <rect x="636" y="80" width="198" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
     <circle cx="650" cy="91" r="3.5" fill="#FFFFFF"/>
     <text x="661" y="95" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">SELF-REPORTED CHECK-IN</text>
@@ -1218,17 +1188,17 @@ def render_daily_momentum_svg(
     <text x="880" y="128" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Time</text>
     <text x="880" y="148" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">{esc(time_str)}</text>
 
-    <text x="636" y="180" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Topics</text>
-    <text x="636" y="199" font-family="'Segoe UI', sans-serif" font-size="13" fill="#FFFFFF">{esc(truncate(topics, 64))}</text>
+    <text x="636" y="176" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Learning Topics</text>
+    <text x="636" y="195" font-family="'Segoe UI', sans-serif" font-size="13" fill="#FFFFFF">{esc(truncate(topics, 64))}</text>
 
-    <text x="636" y="228" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Project Milestone &amp; Creative Work</text>
-    <text x="636" y="247" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#E0F2FE">• {esc(truncate(milestone, 64))}</text>
-    <text x="636" y="266" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#E0F2FE">• {esc(truncate(creative, 64))}</text>
+    <text x="636" y="222" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Project Milestone &amp; Creative Work</text>
+    <text x="636" y="241" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E0F2FE">• {esc(truncate(milestone, 64))}</text>
+    <text x="636" y="259" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E0F2FE">• {esc(truncate(creative, 64))}</text>
 
-    <text x="636" y="295" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Next Priority: <tspan fill="#FFFFFF" font-weight="500">{esc(truncate(next_prio, 52))}</tspan></text>
+    <text x="636" y="286" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Next Priority: <tspan fill="#FFFFFF" font-weight="500">{esc(truncate(next_prio, 52))}</tspan></text>
 
-    <text x="600" y="338" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" fill="#BAE6FD">
-      Verified GitHub data (left; public events reflect a recent limited API window) is kept separate from self-reported check-ins (right).
+    <text x="600" y="324" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" fill="#BAE6FD">
+      Verified GitHub activity (left; events feed covers a recent window) is kept separate from self-reported check-ins (right).
     </text>
   </g>
 </svg>

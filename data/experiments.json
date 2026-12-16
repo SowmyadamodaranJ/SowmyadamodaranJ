@@ -1,0 +1,61 @@
+{
+  "owner": "SD",
+  "source_repository": "https://github.com/SowmyadamodaranJ/MLOPS",
+  "source_document": "https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md",
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "title": "Chronological Split & Synthetic Leakage Eradication",
+      "research_question": "How much of the initial 99.9% predictive maintenance accuracy was caused by 365-day-shifted synthetic telemetry leakage across chronological train/test boundaries?",
+      "hypothesis": "Removing duplicated year-shifted synthetic cycles and enforcing single-pass chronological splitting will eliminate inflated generalization scores and establish an authentic baseline.",
+      "dataset": "Microsoft Azure Predictive Maintenance Dataset — 876,100 authentic hourly telemetry readings across 100 machines, merged with error, failure, and maintenance logs into 31 engineered lag/rolling features.",
+      "baseline": "Prior leakage-affected pipeline (~99.9% accuracy / 0.998 ROC-AUC); re-evaluated against Logistic Regression, Decision Tree, and Random Forest on the authentic chronological split (exact per-baseline tabular scores undocumented in Phase 6 summary).",
+      "method": "Single-pass authentic data loading, chronological split separating historical machine operating hours from future test evaluation windows, and retraining Logistic Regression, Decision Tree, Random Forest, and XGBoost v2.0.0 tracked in MLflow.",
+      "evaluation_metrics": [
+        "F1 Score (primary selection metric)",
+        "ROC-AUC",
+        "Accuracy",
+        "Precision",
+        "Recall"
+      ],
+      "results": "XGBoost v2.0.0 selected as champion on authentic chronological split: F1 = 0.8250, ROC-AUC = 0.8870, Accuracy = 0.8420, Precision = 0.8160, Recall = 0.8350.",
+      "limitations": "Individual per-model baseline scores for Logistic Regression, Decision Tree, and Random Forest are not listed in PHASE_6_FINAL_AUDIT_REPORT.md (marked undocumented here); benchmark uses public Azure PdM telemetry rather than live factory sensors.",
+      "next_experiment": "Log and publish a side-by-side tabular comparison of all four models from MLflow runs and evaluate multi-horizon failure lead-time windows."
+    },
+    {
+      "id": "EXP-002",
+      "title": "Decision Threshold Sweep & Fleet Risk-Tier Calibration",
+      "research_question": "Can an F1-maximizing probability threshold plus a sub-threshold warning band produce operationally distinct maintenance tiers across the 100-machine fleet?",
+      "hypothesis": "Sweeping classification thresholds for F1 maximization and routing intermediate probabilities into a Warning tier will separate critical imminent failures from early voltage/error anomalies without flooding P1 alerts.",
+      "dataset": "100-machine fleet diagnostic feature records generated from the Azure PdM authentic pipeline (`models/saved_models/feature_names.pkl` 31-feature contract).",
+      "baseline": "Default 0.50 binary threshold and legacy static/mock rule (`age > 18`).",
+      "method": "F1-maximization threshold sweep yielding optimal threshold 0.8781, paired with Decision Engine risk-tier mapping (`MONITOR`, `WARNING`, `CRITICAL`) and live verification via `scripts/verify_user_flow.py`.",
+      "evaluation_metrics": [
+        "Optimal F1 Threshold",
+        "Fleet Tier Distribution",
+        "Inference Latency (ms)",
+        "Automated E2E & Unit Test Pass Rate"
+      ],
+      "results": "Threshold 0.8781 partitioned the 100 machines into 51 Healthy, 38 Warning, and 11 Critical; live diagnostic checks verified Machine 1 (0.0000 prob, MONITOR), Machine 35 (0.4509 prob, WARNING), and Machine 94 (0.9993 prob, CRITICAL) at <15ms inference latency with 56/56 backend & frontend tests passing.",
+      "limitations": "Cost-weighted asymmetric false-negative vs. false-positive penalties were not tuned against plant downtime costs (undocumented).",
+      "next_experiment": "Evaluate precision-recall sensitivity under asymmetric maintenance-cost weights."
+    },
+    {
+      "id": "EXP-003",
+      "title": "TreeSHAP Attribution & Python 3.13 KS Drift Fallback",
+      "research_question": "Does TreeSHAP surface interpretable sensor drivers per machine, and can a Kolmogorov-Smirnov (KS) fallback preserve drift monitoring where Evidently AI fails on Python 3.13?",
+      "hypothesis": "TreeSHAP will identify dominant rolling-window telemetry drivers per prediction, while two-sample KS scoring in `drift_service.py` will maintain continuous drift checks without legacy Pydantic v1 breakage.",
+      "dataset": "31-feature engineered telemetry slices across representative fleet tiers (Machines 1, 35, and 94).",
+      "baseline": "Evidently AI drift module (incompatible on Python 3.13 due to Pydantic v1 internals).",
+      "method": "Integrated TreeSHAP waterfall explanations (`/api/explain`) and replaced broken Evidently calls in `drift_service.py` with statistical Kolmogorov-Smirnov drift testing.",
+      "evaluation_metrics": [
+        "Top SHAP Driver Magnitude",
+        "Runtime Compatibility on Python 3.13",
+        "API Test Coverage"
+      ],
+      "results": "TreeSHAP surfaced `volt_rolling24h_mean` (-0.856 on Machine 1; +2.631 on Machine 35) and `total_errors_rolling24h` (+6.223 on Machine 94); KS fallback ran cleanly on Python 3.13 across 52 backend tests (69%–88% module coverage).",
+      "limitations": "KS univariate tests do not capture multivariate covariate shift interactions; Docker container runtime remains unexecuted locally.",
+      "next_experiment": "Benchmark multivariate population stability / Wasserstein drift checks inside a containerized Linux CI runner."
+    }
+  ]
+}

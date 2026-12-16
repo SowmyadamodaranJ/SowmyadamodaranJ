@@ -1,0 +1,93 @@
+{
+  "owner": "SD",
+  "github_username": "SowmyadamodaranJ",
+  "projects": [
+    {
+      "id": "archnexus",
+      "name": "ARCHNEXUS",
+      "status": "undocumented",
+      "problem_addressed": "Undocumented — repository and specification have not yet been published under SowmyadamodaranJ.",
+      "what_built": "Undocumented.",
+      "technologies": [],
+      "repository_url": null,
+      "live_demo_url": null,
+      "evidence_links": [],
+      "notes": "Listed per portfolio roadmap; awaiting public repository or documentation link."
+    },
+    {
+      "id": "smart-factory-pdm",
+      "name": "Smart Factory Predictive Maintenance (PdM)",
+      "status": "engineering_prototype",
+      "problem_addressed": "Predicting industrial machinery component failures ahead of breakdown using multi-source hourly telemetry, error logs, and maintenance history.",
+      "what_built": "End-to-end MLOps prototype combining single-pass authentic data loading, 31 lag/rolling engineered features, chronological train/test splitting, XGBoost v2.0.0 classification, TreeSHAP waterfall explanations, Flask API inference (<15ms), SQLite prediction storage, React Vite dashboard, MLflow experiment tracking, and DVC pipeline definitions.",
+      "technologies": [
+        "Python",
+        "XGBoost",
+        "MLflow",
+        "SHAP",
+        "Flask",
+        "React",
+        "Docker",
+        "DVC"
+      ],
+      "repository_url": "https://github.com/SowmyadamodaranJ/MLOPS",
+      "live_demo_url": null,
+      "evidence_links": [
+        {
+          "label": "Source Repository",
+          "url": "https://github.com/SowmyadamodaranJ/MLOPS"
+        },
+        {
+          "label": "Phase 6 Audit Report",
+          "url": "https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md"
+        }
+      ],
+      "notes": "Verified 80–85% working PBL prototype in MLOPS repository; Docker Compose files are validated, though Docker Desktop was not run on the local Windows host."
+    },
+    {
+      "id": "mentora-ai-interview-coach",
+      "name": "Mentora — AI Interview Coach",
+      "status": "live_web_application",
+      "problem_addressed": "Providing structured mock interview practice with session tracking, feedback views, and progress analytics.",
+      "what_built": "React + TypeScript + Tailwind CSS web application deployed on Vercel with Supabase client integration, Recharts analytics, authentication page, dashboard, interview session flow, feedback review, history, and settings pages.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Recharts",
+        "Vite",
+        "Vercel"
+      ],
+      "repository_url": "https://github.com/SowmyadamodaranJ/Mentora",
+      "live_demo_url": "https://mentora-by-damo.vercel.app/",
+      "evidence_links": [
+        {
+          "label": "Live Demo",
+          "url": "https://mentora-by-damo.vercel.app/"
+        },
+        {
+          "label": "Source Repository",
+          "url": "https://github.com/SowmyadamodaranJ/Mentora"
+        }
+      ],
+      "notes": "Public repository verified with src/pages/{AuthPage,DashboardPage,InterviewPage,FeedbackPage,HistoryPage,AnalyticsPage,SettingsPage}.tsx."
+    },
+    {
+      "id": "harvestops-agtech",
+      "name": "HarvestOps — AgTech",
+      "status": "private_prototype",
+      "problem_addressed": "Supporting post-harvest farmer decisions between immediate selling and storage across local mandi markets.",
+      "what_built": "Prototype-stage Progressive Web App (PWA) workflow for SELL / STORE decision support and smart mandi market comparison; SMS and WhatsApp communication flows remain planned concepts.",
+      "technologies": [
+        "React",
+        "FastAPI",
+        "PWA"
+      ],
+      "repository_url": null,
+      "live_demo_url": null,
+      "evidence_links": [],
+      "notes": "Repository is currently private / not publicly published; implementation details beyond stated prototype scope remain undocumented."
+    }
+  ]
+}

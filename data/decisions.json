@@ -1,0 +1,61 @@
+{
+  "owner": "SD",
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "title": "Chronological Split + F1 Threshold (0.8781) Over Random Split",
+      "system": "Smart Factory Predictive Maintenance (MLOPS)",
+      "context": "Duplicated 365-day-shifted synthetic telemetry caused random/mixed cycles to leak across train and test sets, producing misleading 99.9% accuracy.",
+      "decision": "Enforced single-pass authentic loading of 876,100 Azure PdM rows with strict chronological train/test splitting and an F1-maximized decision threshold of 0.8781.",
+      "alternatives_considered": [
+        "Keep random/stratified split across full combined synthetic + real telemetry",
+        "Use default 0.50 probability cutoff without threshold tuning"
+      ],
+      "trade_offs": "Headline accuracy dropped from 99.9% to an authentic 0.8420 (F1 0.8250, ROC-AUC 0.8870), trading vanity metrics for realistic temporal evaluation and fewer false P1 alerts.",
+      "supporting_evidence": "https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md",
+      "limitations": "Single historical split rather than rolling walk-forward cross-validation."
+    },
+    {
+      "id": "ADR-002",
+      "title": "Kolmogorov-Smirnov Drift Fallback Over Evidently AI on Python 3.13",
+      "system": "Smart Factory Predictive Maintenance (MLOPS)",
+      "context": "Evidently AI failed on Python 3.13 due to legacy Pydantic v1 internals, risking runtime failure in drift monitoring.",
+      "decision": "Implemented a statistical Kolmogorov-Smirnov (KS) drift test fallback inside `drift_service.py`.",
+      "alternatives_considered": [
+        "Pin entire backend environment to an older Python version solely for Evidently",
+        "Disable drift monitoring altogether"
+      ],
+      "trade_offs": "Maintains Python 3.13 compatibility and continuous drift scoring, at the cost of univariate feature-by-feature tests rather than multivariate shift dashboards.",
+      "supporting_evidence": "https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md",
+      "limitations": "Does not detect joint cross-feature correlation drift."
+    },
+    {
+      "id": "ADR-003",
+      "title": "Direct PNG Portrait & Pure SVG Telemetry Over Embedded Data-URI SVGs and Unstable Endpoints",
+      "system": "GitHub Profile (SowmyadamodaranJ)",
+      "context": "GitHub serves raw SVG files with `Content-Security-Policy: default-src 'none'`, blocking `data:image/png;base64` portraits inside `<img src='...svg'>`, while third-party `github-readme-activity-graph.vercel.app` returned HTTP 402.",
+      "decision": "Render `assets/profile-photo.png` directly in Markdown/HTML for the Hero portrait and generate Streak Pulse, Contribution Arcade, Coding Profiles, and Daily Momentum SVGs in Python via GitHub Actions.",
+      "alternatives_considered": [
+        "Embed base64 PNG inside `profile-glass-card.svg`",
+        "Rely exclusively on third-party Vercel card proxies for activity and coding profiles"
+      ],
+      "trade_offs": "Eliminates CSP blocking and third-party 402 outages while enabling automated 8:30 PM IST updates; requires Python + GitHub Actions workflow maintenance.",
+      "supporting_evidence": "scripts/generate_daily_momentum.py & .github/workflows/daily-momentum.yml",
+      "limitations": "SVG telemetry reflects the latest scheduled/pushed workflow sync rather than sub-second browser polling."
+    },
+    {
+      "id": "ADR-004",
+      "title": "Latest-Valid-Wins Deduplication & Stale-Calendar Guard in Daily Momentum",
+      "system": "GitHub Profile Automation (SowmyadamodaranJ)",
+      "context": "Initial `load_daily_progress()` kept the first entry for duplicate dates (discarding later updates) and `compute_streaks()` clamped `today` to stale calendar dates.",
+      "decision": "Enforced schema validation (`validate_progress_entry`), latest-valid-entry-wins per date, chronological ordering, and explicit stale-calendar detection (`stale_gap > 1 day`).",
+      "alternatives_considered": [
+        "First-entry-wins deduplication",
+        "Silently clamping stale calendars or displaying 0 on network errors"
+      ],
+      "trade_offs": "Slightly stricter JSON validation that skips malformed records rather than failing the whole build, while ensuring self-reported updates are never silently lost and stale calendars never show false active streaks.",
+      "supporting_evidence": "tests/test_daily_momentum.py",
+      "limitations": "Malformed entries are skipped during load rather than auto-repaired in place."
+    }
+  ]
+}

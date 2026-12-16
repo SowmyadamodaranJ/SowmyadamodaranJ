@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" fill="none" role="img" aria-label="MLOPS Phase 6 Evaluation Metrics and Fleet Triage">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05132E"/>
+      <stop offset="50%" stop-color="#0B224D"/>
+      <stop offset="100%" stop-color="#081A3D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="310" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect x="20" y="14" width="1160" height="282" rx="20" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.3"/>
+
+    <text x="46" y="44" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2" fill="#FFFFFF">RESEARCH EVIDENCE · XGBOOST v2.0.0 ON AUTHENTIC CHRONOLOGICAL SPLIT</text>
+    <text x="1154" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">876,100 Azure PdM Rows · Threshold 0.8781</text>
+
+    <!-- Left Panel: Champion Metrics -->
+    <g transform="translate(46, 68)">
+      <rect width="560" height="202" rx="14" fill="#041026" fill-opacity="0.7" stroke="#7DD3FC" stroke-opacity="0.4"/>
+      <text x="20" y="28" font-family="'Fira Code', monospace" font-size="11" font-weight="700" fill="#7DD3FC">AUTHENTIC CHAMPION METRICS (POST LEAKAGE FIX)</text>
+
+      <!-- F1 -->
+      <text x="20" y="60" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">F1 Score (Primary)</text>
+      <text x="536" y="60" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" font-weight="700" fill="#FFFFFF">0.8250</text>
+      <rect x="175" y="49" width="295" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="175" y="49" width="243" height="10" rx="5" fill="url(#bar)"/>
+
+      <!-- ROC-AUC -->
+      <text x="20" y="92" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">ROC-AUC</text>
+      <text x="536" y="92" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" fill="#BAE6FD">0.8870</text>
+      <rect x="175" y="81" width="295" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="175" y="81" width="262" height="10" rx="5" fill="url(#bar)"/>
+
+      <!-- Accuracy -->
+      <text x="20" y="124" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">Accuracy</text>
+      <text x="536" y="124" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" fill="#BAE6FD">0.8420</text>
+      <rect x="175" y="113" width="295" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="175" y="113" width="248" height="10" rx="5" fill="url(#bar)"/>
+
+      <!-- Precision -->
+      <text x="20" y="156" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">Precision</text>
+      <text x="536" y="156" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" fill="#BAE6FD">0.8160</text>
+      <rect x="175" y="145" width="295" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="175" y="145" width="241" height="10" rx="5" fill="url(#bar)"/>
+
+      <!-- Recall -->
+      <text x="20" y="188" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">Recall</text>
+      <text x="536" y="188" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" fill="#BAE6FD">0.8350</text>
+      <rect x="175" y="177" width="295" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="175" y="177" width="246" height="10" rx="5" fill="url(#bar)"/>
+    </g>
+
+    <!-- Right Panel: Fleet Diagnostic Verification -->
+    <g transform="translate(632, 68)">
+      <rect width="522" height="202" rx="14" fill="#041026" fill-opacity="0.7" stroke="#FFFFFF" stroke-opacity="0.4"/>
+      <text x="20" y="28" font-family="'Fira Code', monospace" font-size="11" font-weight="700" fill="#FFFFFF">FLEET TRIAGE (100 MACHINES) &amp; SHAP SAMPLES</text>
+
+      <!-- Stacked Fleet Distribution Bar -->
+      <text x="20" y="58" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">51 Healthy · 38 Warning · 11 Critical</text>
+      <rect x="20" y="68" width="246" height="14" rx="4" fill="#38BDF8"/>
+      <rect x="270" y="68" width="183" height="14" rx="4" fill="#2563EB"/>
+      <rect x="457" y="68" width="45" height="14" rx="4" fill="#FFFFFF"/>
+
+      <text x="20" y="110" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">• Machine 1  (MONITOR): prob 0.0000 · Health 100.0</text>
+      <text x="20" y="132" font-family="'Fira Code', monospace" font-size="11" fill="#BAE6FD">• Machine 35 (WARNING): prob 0.4509 · volt_rolling24h (+2.631)</text>
+      <text x="20" y="154" font-family="'Fira Code', monospace" font-size="11" fill="#FFFFFF">• Machine 94 (CRITICAL): prob 0.9993 · errors_24h (+6.223)</text>
+      <text x="20" y="182" font-family="'Fira Code', monospace" font-size="10.5" fill="#93C5FD">Verified via PHASE_6_FINAL_AUDIT_REPORT.md (56/56 tests passed)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "owner": "SD",
+  "status": "awaiting_owner_uploads",
+  "supported_categories": [
+    "Poster Design",
+    "Canva",
+    "Adobe Express",
+    "Visual Editing"
+  ],
+  "samples": [],
+  "notes": "No genuine poster, Canva, Adobe Express, or visual-editing image files are currently stored in assets/creative/. Add real design exports and register them in this manifest."
+}

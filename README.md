@@ -1,18 +1,30 @@
 <!--
   GITHUB PROFILE: SD (SowmyadamodaranJ)
-  Identity: SD — AI · Software Engineering · Creative Technology
-  Theme: White & Blue Liquid Glass
+  Design Direction: Balanced Personal Brand · White + Ice Blue + Liquid Glass
+  Structured Sources: data/projects.json · data/experiments.json · data/decisions.json · data/creative-work.json · data/daily-progress.json
 -->
 
 <p align="center">
   <img src="assets/hero-liquid-glass.svg" width="100%" alt="SD — AI, Software Engineering, and Creative Technology"/>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=SD+%E2%80%A2+AI+%26+Machine+Learning+Enthusiast;Aspiring+AI+%26+Agentic+AI+Engineer;Full-Stack+Developer+%26+Project+Builder;Creative+Designer+%E2%80%A2+Posters+%26+Visual+Storytelling" alt="SD introduction tagline"/>
-</p>
+## 1. Hero
 
-<p align="center">
+<table>
+<tr>
+<td width="30%" align="center" valign="middle">
+  <img src="assets/profile-photo.png" width="215" alt="SD portrait"/>
+</td>
+<td width="70%" valign="middle">
+
+### SD
+**AI · Software Engineering · Creative Technology**
+
+Third-year B.Tech Information Technology undergraduate (**2024–2028**) at Chennai Institute of Technology, building AI-powered applications and exploring Agentic AI, Machine Learning, and Full-Stack Development alongside visual design.
+
+> *"My goal is big, but my determination is bigger."*
+
+<p>
   ⌘ <a href="https://github.com/SowmyadamodaranJ">GitHub</a> &nbsp;·&nbsp;
   ◈ <a href="https://linkedin.com/in/sowmya-damodaran-j-69232732a">LinkedIn</a> &nbsp;·&nbsp;
   ⟨/⟩ <a href="https://leetcode.com/u/Sowmya_damodaran/">LeetCode</a> &nbsp;·&nbsp;
@@ -20,40 +32,30 @@
   ✉ <a href="mailto:jsdamu2007@gmail.com">Email</a>
 </p>
 
----
-
-## 👋 About SD
-
-<table>
-<tr>
-<td width="35%" align="center" valign="middle">
-  <img src="assets/profile-photo.png" width="235" alt="SD portrait"/>
-  <br/><br/>
-  <strong>SD</strong><br/>
-  <sub>AI · Software Engineering · Creative Technology</sub><br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=SowmyadamodaranJ&label=Profile+Views&color=2563EB&style=flat-square" alt="Profile Views"/>
-</td>
-<td width="65%" valign="middle">
-
-I'm **SD** — a third-year Information Technology student interested in building intelligent systems and turning ideas into practical technology.
-
-My interests span **Artificial Intelligence**, **Machine Learning**, **Agentic AI**, and **Full-Stack Development**. I enjoy exploring how technology works, experimenting with new tools, and developing projects that solve meaningful problems.
-
-Beyond coding, I enjoy **creative design**, **poster creation**, and **visual storytelling** using Canva and Adobe Express. I believe in continuous learning, building through experimentation, and making every project an opportunity to improve.
-
-| Education | Career Direction |
-| :--- | :--- |
-| **B.Tech — Information Technology**<br/>Chennai Institute of Technology<br/>`2024–2028` · Third Year | **AI Engineer** · **Agentic AI Engineer**<br/>Complementary: Full-Stack Development<br/>Creative: Visual & Poster Design |
-
 </td>
 </tr>
 </table>
 
 ---
 
-## 🛠️ Technical Interests & Skills
+## 2. About
 
-> **Proficiency note:** Core problem-solving and project work center on `Python`, `Java`, `React`, `TypeScript`, and applied ML tooling; `SQL` (foundational) and specialized security/cloud tools are used in project and lab contexts.
+I'm **SD** — a third-year Information Technology student interested in building intelligent systems and turning ideas into practical technology.
+
+My interests span **Artificial Intelligence**, **Machine Learning**, **Agentic AI**, and **Full-Stack Development**. I enjoy exploring how technology works, experimenting with new tools, and developing projects that solve meaningful problems.
+
+Beyond coding, I also enjoy **creative design**, **poster creation**, and **visual storytelling** using Canva and Adobe Express. I believe in continuous learning, building through experimentation, and making every project an opportunity to improve.
+
+| Academic Profile | Career Direction |
+| :--- | :--- |
+| **Degree:** B.Tech — Information Technology (`2024–2028`, Third Year) | **Primary Focus:** AI Engineer · Agentic AI Engineer |
+| **Institution:** Chennai Institute of Technology | **Complementary Engineering:** Full-Stack Development |
+
+---
+
+## 3. Technical Toolkit
+
+> **Proficiency distinction:** Core problem-solving and project implementation center on `Python`, `Java`, `React`, `TypeScript`, and applied ML workflows; `SQL` (foundational) and specialized cloud/security tools are used in scoped project and lab contexts.
 
 **Programming**
 
@@ -105,57 +107,57 @@ Beyond coding, I enjoy **creative design**, **poster creation**, and **visual st
   <img src="assets/tech/openvas.svg" height="32" alt="OpenVAS"/>
 </p>
 
-**Creative Tools**
-
-<p>
-  <img src="assets/tech/canva.svg" height="32" alt="Canva"/>
-  <img src="assets/tech/adobe-express.svg" height="32" alt="Adobe Express"/>
-  <img src="assets/tech/poster-design.svg" height="32" alt="Poster Design"/>
-  <img src="assets/tech/visual-editing.svg" height="32" alt="Visual Editing"/>
-  <img src="assets/tech/creative-design.svg" height="32" alt="Creative Design"/>
-</p>
-
 ---
 
-## 🚀 Featured Projects
+## 4. Featured Projects
+
+> Source of truth: [data/projects.json](data/projects.json). Projects without a public repository are marked accurately without fabricated links or claims.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏭 Smart Factory Predictive Maintenance
-**Status:** `Engineering & ML Implementation`
+### 1. ARCHNEXUS
+**Status:** `Undocumented / No Public Repository`
 
-- **Problem Addressed:** Detecting industrial machinery component failure risks early from multi-source telemetry, error, and maintenance logs.
-- **What SD Built:** End-to-end ML pipeline with data cleaning, lag/rolling feature engineering, chronological train/test splitting, `XGBoost` model comparison, `MLflow` experiment tracking, `SHAP` explainability, and risk-based decision support.
-- **Technologies:** `Python` · `XGBoost` · `MLflow` · `SHAP` · `Docker`
-- **Repository:** [SowmyadamodaranJ/MLOPS](https://github.com/SowmyadamodaranJ/MLOPS)
+- **Problem Addressed:** Undocumented — public specification and repository have not yet been published under `SowmyadamodaranJ`.
+- **What Was Built:** Undocumented.
+- **Evidence:** Repository not publicly available.
 
 </td>
 <td width="50%" valign="top">
 
-### 🎙️ Mentora — AI Interview Coach
-**Status:** `Live Web Application`
+### 2. Smart Factory Predictive Maintenance (PdM)
+**Status:** `Engineering & ML Prototype (80–85% PBL)`
 
-- **Problem Addressed:** Helping candidates practice structured interviews with measurable feedback and progress tracking.
-- **What SD Built:** Full-stack web app with authentication (`Supabase`), mock interview session flow, speech-recognition and facial-expression analysis modules, confidence analytics (`Recharts`), feedback view, interview history, and dashboard.
-- **Technologies:** `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Recharts`
-- **Links:** [Live Demo](https://mentora-by-damo.vercel.app/) · [Source Repository](https://github.com/SowmyadamodaranJ/Mentora)
+- **Problem Addressed:** Predicting industrial machinery component failures ahead of breakdown from hourly telemetry, error, and maintenance logs.
+- **What Was Built:** End-to-end MLOps prototype featuring authentic single-pass data loading, 31 lag/rolling features, chronological splitting, `XGBoost v2.0.0`, `TreeSHAP` explanations, `Flask` REST inference, `SQLite` prediction history, `React` Vite dashboard, `MLflow` tracking, and `DVC` pipeline definitions.
+- **Technologies:** `Python` · `XGBoost` · `MLflow` · `SHAP` · `Flask` · `React` · `Docker`
+- **Evidence:** [Repository](https://github.com/SowmyadamodaranJ/MLOPS) · [Phase 6 Audit Report](https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🌾 HarvestOps — AgTech
-**Status:** `Prototype & Concept Exploration`
+### 3. Mentora — AI Interview Coach
+**Status:** `Live Web Application`
 
-- **Problem Addressed:** Supporting post-harvest decisions for farmers evaluating whether to sell immediately or store produce across local markets.
-- **What SD Built / Designed:**
-  - *Implemented prototype:* Farmer-oriented Progressive Web App (PWA) workflow, `SELL / STORE` decision-support views, mandi information, and smart market-price comparison cards.
-  - *Planned / concept:* Automated SMS and WhatsApp communication alerts.
-- **Technologies:** `React` · `FastAPI` · `PWA` · `Market Intelligence`
-- **Repository:** Private / Prototype in progress
+- **Problem Addressed:** Providing structured mock interview practice with session history and performance analytics.
+- **What Was Built:** `React` + `TypeScript` + `Tailwind CSS` SPA hosted on Vercel, integrated with `@supabase/supabase-js` authentication/storage and `Recharts` analytics across `AuthPage`, `DashboardPage`, `InterviewPage`, `FeedbackPage`, `HistoryPage`, and `SettingsPage`.
+- **Technologies:** `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Recharts` · `Vite`
+- **Evidence:** [Live Demo](https://mentora-by-damo.vercel.app/) · [Repository](https://github.com/SowmyadamodaranJ/Mentora)
+
+</td>
+<td width="50%" valign="top">
+
+### 4. HarvestOps — AgTech
+**Status:** `Private / Prototype in Progress`
+
+- **Problem Addressed:** Supporting farmer post-harvest decisions between selling immediately and storing produce across mandi markets.
+- **What Was Built:** Prototype-stage Progressive Web App (PWA) workflow for `SELL / STORE` decision support and mandi price comparison cards; SMS and WhatsApp communication concepts remain planned.
+- **Technologies:** `React` · `FastAPI` · `PWA`
+- **Evidence:** Repository currently private / undocumented publicly.
 
 </td>
 </tr>
@@ -163,24 +165,69 @@ Beyond coding, I enjoy **creative design**, **poster creation**, and **visual st
 
 ---
 
-## 🧭 Current Focus
+## 5. Architecture Lab
+
+Documented system architectures, data flows, and component boundaries derived directly from inspected repositories (`SowmyadamodaranJ/MLOPS` and `SowmyadamodaranJ/Mentora`).
 
 <p align="center">
-  <img src="assets/activity-status-glass.svg" width="100%" alt="SD Current Focus — Curated Snapshot"/>
+  <img src="assets/architecture/mlops-pipeline.svg" width="100%" alt="Smart Factory Predictive Maintenance System Architecture"/>
 </p>
+
+- **PdM Component Boundaries:** Offline data preparation & training (`src/pipeline.py`, `DVC` stages `prepare → featurize → train → evaluate`, `MLflow` registry on port `5001`) are isolated from runtime inference (`Flask` backend `/api/predict`, `/api/explain`, `/api/health-queue`, `SQLite`) via the `31`-feature artifact contract (`models/saved_models/feature_names.pkl`). See [MLOPS docker-compose.yml](https://github.com/SowmyadamodaranJ/MLOPS/blob/main/docker-compose.yml).
+
+<p align="center">
+  <img src="assets/architecture/mentora-system.svg" width="100%" alt="Mentora AI Interview Coach Component Architecture"/>
+</p>
+
+- **Mentora Component Boundaries:** Browser-based React SPA routes (`src/pages/*`) consume shared auth/session state (`src/contexts/`, `src/hooks/`) and persist user records via `@supabase/supabase-js` backed by `supabase/` schema definitions. See [Mentora src/pages](https://github.com/SowmyadamodaranJ/Mentora/tree/main/src/pages).
 
 ---
 
-## 📊 GitHub Statistics
+## 6. Research & Experiment Log
+
+> Source of truth: [data/experiments.json](data/experiments.json) · Verified against [MLOPS Phase 6 Final Audit Report](https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md).
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SowmyadamodaranJ&show_icons=true&hide_border=true&bg_color=07142B&title_color=FFFFFF&icon_color=38BDF8&text_color=E0F2FE&rank_icon=github" alt="SD GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyadamodaranJ&layout=compact&hide_border=true&bg_color=07142B&title_color=FFFFFF&text_color=E0F2FE" alt="SD most used languages"/>
+  <img src="assets/research/mlops-experiment-comparison.svg" width="100%" alt="MLOPS Phase 6 Experiment Evaluation Chart"/>
 </p>
+
+| Experiment | Research Question & Hypothesis | Dataset & Baseline | Method & Evaluation | Results, Limitations & Next Step |
+| :--- | :--- | :--- | :--- | :--- |
+| **EXP-001**<br/>Chronological Split & Leakage Eradication | **RQ:** How much of `99.9%` accuracy came from 365-day-shifted synthetic cycle leakage?<br/>**H:** Single-pass authentic loading + chronological split removes inflation. | **Dataset:** Azure PdM (`876,100` hourly rows, `100` machines, `31` features).<br/>**Baseline:** Leakage-affected `99.9%` acc / `0.998` AUC; LR, DT, RF baselines (per-model tabular numbers *undocumented*). | Chronological split + retraining LR, DT, RF, `XGBoost v2.0.0` in `MLflow`.<br/>**Metrics:** F1, ROC-AUC, Accuracy, Precision, Recall. | **Results:** `XGBoost` F1 `0.8250`, ROC-AUC `0.8870`, Acc `0.8420`, Prec `0.8160`, Rec `0.8350`.<br/>**Limits:** Per-baseline table omitted in report; public telemetry.<br/>**Next:** Export 4-model MLflow comparison table. |
+| **EXP-002**<br/>Threshold Sweep & Fleet Risk Triage | **RQ:** Can F1 threshold tuning + warning bands separate fleet tiers?<br/>**H:** Optimal thresholding avoids P1 alert fatigue while surfacing warning anomalies. | **Dataset:** `100`-machine diagnostic feature set (`31` features).<br/>**Baseline:** Default `0.50` cutoff & legacy static rule (`age > 18`). | F1-maximization sweep (`0.8781`) + Decision Engine (`MONITOR`/`WARNING`/`CRITICAL`).<br/>**Metrics:** Threshold, Fleet split, Latency, Test pass rate. | **Results:** `51` Healthy / `38` Warning / `11` Critical (`<15ms`, `56/56` tests passed; Machine 1 `0.0000`, Machine 35 `0.4509`, Machine 94 `0.9993`).<br/>**Limits:** Maintenance cost asymmetry not modeled.<br/>**Next:** Cost-weighted threshold sensitivity. |
+| **EXP-003**<br/>TreeSHAP & KS Drift Fallback | **RQ:** Does TreeSHAP surface clear drivers and can KS preserve drift checks on Python 3.13?<br/>**H:** KS fallback in `drift_service.py` avoids Pydantic v1 failures. | **Dataset:** `31`-feature telemetry slices across Machines `1`, `35`, `94`.<br/>**Baseline:** Evidently AI (fails on Python 3.13). | `/api/explain` TreeSHAP waterfall + two-sample KS fallback.<br/>**Metrics:** Top SHAP magnitude, Python 3.13 test pass rate. | **Results:** `volt_rolling24h_mean` (`-0.856` M1 / `+2.631` M35) & `total_errors_rolling24h` (`+6.223` M94); `52` backend tests passed (`69%–88%` cov).<br/>**Limits:** KS is univariate; Docker unrun locally.<br/>**Next:** Containerized multivariate drift checks. |
 
 ---
 
-## 🔥 Streak Pulse & Contribution Arcade
+## 7. Engineering Decisions
+
+> Source of truth: [data/decisions.json](data/decisions.json).
+
+| Decision | Context & Alternatives Considered | Trade-offs, Evidence & Limitations |
+| :--- | :--- | :--- |
+| **ADR-001:** Chronological Split + `0.8781` Threshold (`MLOPS`) | 365-day-shifted synthetic telemetry leaked across random splits.<br/>*Alternatives:* Random split; fixed `0.50` cutoff. | **Trade-off:** Replaced inflated `99.9%` score with authentic `0.8250` F1 / `0.8420` accuracy.<br/>**Evidence:** [Phase 6 Audit](https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md) · **Limit:** Single temporal split. |
+| **ADR-002:** KS Drift Fallback Over Evidently AI (`MLOPS`) | Evidently AI failed under Python 3.13 (Pydantic v1 internals).<br/>*Alternatives:* Downgrade Python globally; disable drift checks. | **Trade-off:** Preserved continuous drift scoring on Python 3.13, at the cost of univariate-only tests.<br/>**Evidence:** [Phase 6 Audit](https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md) · **Limit:** No joint multivariate drift view. |
+| **ADR-003:** Direct PNG Portrait & Pure SVG Telemetry (`Profile`) | GitHub raw SVG CSP (`default-src 'none'`) blocks embedded `data:` URIs in `<img>`, and external activity-graph proxies returned HTTP `402`.<br/>*Alternatives:* Embedded base64 SVG portrait; third-party proxies. | **Trade-off:** Reliable rendering without proxy outages; relies on scheduled GitHub Actions.<br/>**Evidence:** [generate_daily_momentum.py](scripts/generate_daily_momentum.py) · **Limit:** Synced per schedule/push. |
+| **ADR-004:** Latest-Valid-Wins & Stale-Calendar Guard (`Profile`) | First-entry-wins dropped updated daily check-ins, and clamping `today` masked stale calendars.<br/>*Alternatives:* First-entry-wins; showing `0` on errors. | **Trade-off:** Preserves latest valid user check-ins and honest stale/unavailable states; malformed entries are skipped.<br/>**Evidence:** [test_daily_momentum.py](tests/test_daily_momentum.py) · **Limit:** No auto-repair of malformed JSON rows. |
+
+---
+
+## 8. Coding & Problem-solving
+
+Consolidated verified statistics from **LeetCode** and **CodeChef** (timestamped inside the card; refreshed automatically via [generate_daily_momentum.py](scripts/generate_daily_momentum.py)).
+
+<p align="center">
+  <img src="assets/coding-profiles.svg" width="100%" alt="SD Coding and Problem-Solving — LeetCode and CodeChef"/>
+</p>
+
+- **Verified Profiles:** [LeetCode (`Sowmya_damodaran`)](https://leetcode.com/u/Sowmya_damodaran/) · [CodeChef (`damodaran_2007`)](https://www.codechef.com/users/damodaran_2007)
+- **Hackathons (Self-reported):** `5× national-level hackathon finalist` (unverified externally in this repository).
+
+---
+
+## 9. GitHub Activity
+
+> Note: Public GitHub contribution counts and event feeds reflect public repository timing only and are not a complete measure of engineering depth or private work.
 
 <p align="center">
   <img src="assets/streak-pulse.svg" width="100%" alt="SD Streak Pulse — Verified GitHub Contribution Streak and Heatmap"/>
@@ -190,71 +237,47 @@ Beyond coding, I enjoy **creative design**, **poster creation**, and **visual st
   <img src="assets/contribution-arcade.svg" width="100%" alt="SD Contribution Arcade — Daily Game Animation of Verified GitHub Contributions"/>
 </p>
 
----
-
-## 📈 Daily Momentum
-
 <p align="center">
-  <img src="assets/daily-momentum.svg" width="100%" alt="SD Daily Momentum — Verified GitHub Activity and Self-Reported Check-In"/>
+  <img src="assets/daily-momentum.svg" width="100%" alt="SD Daily Momentum — Recent Public Activity and Self-Reported Check-In"/>
 </p>
 
 <p align="center">
-  <sub>Automated daily at ~8:30 PM IST via GitHub Actions · <a href="data/weekly-review.md">Weekly Review</a> · <a href="data/daily-progress.json">Daily Check-In Log</a></sub>
+  <sub>Automated daily at ~8:30 PM IST via <a href=".github/workflows/daily-momentum.yml">GitHub Actions</a> · <a href="data/weekly-review.md">Weekly Review</a> · <a href="data/daily-progress.json">Daily Check-In Log</a></sub>
 </p>
 
 ---
 
-## 🏆 Coding Profiles & Achievements
+## 10. Creative Studio
 
-<p align="center">
-  <img src="assets/coding-profiles.svg" width="100%" alt="SD Animated Coding Profiles — GitHub, LeetCode, and CodeChef"/>
+> Source of truth: [data/creative-work.json](data/creative-work.json) · Design directory: [assets/creative/](assets/creative/).
+
+<p>
+  <img src="assets/tech/canva.svg" height="32" alt="Canva"/>
+  <img src="assets/tech/adobe-express.svg" height="32" alt="Adobe Express"/>
+  <img src="assets/tech/poster-design.svg" height="32" alt="Poster Design"/>
+  <img src="assets/tech/visual-editing.svg" height="32" alt="Visual Editing"/>
+  <img src="assets/tech/creative-design.svg" height="32" alt="Creative Design"/>
 </p>
 
-<p align="center">
-  <img width="72%" src="https://leetcard.jacoblin.cool/Sowmya_damodaran?theme=nord&font=Fira%20Code&ext=heatmap" alt="SD Animated LeetCode Stats and Heatmap"/>
-</p>
-
-- 💻 **LeetCode ([Sowmya_damodaran](https://leetcode.com/u/Sowmya_damodaran/)) & CodeChef ([damodaran_2007](https://www.codechef.com/users/damodaran_2007)):** Live verified stats synced automatically into the animated Coding Profiles card above (`656` combined verified problems solved across LeetCode & CodeChef at last sync).
-- 📝 **Hackathons (Self-reported):** `5× national-level hackathon finalist` (self-reported).
+- **Gallery Status:** `Awaiting design file uploads` — No genuine Canva, Adobe Express, poster-design, or visual-editing export files are currently stored in `assets/creative/`. Actual design samples will be displayed here once added to `assets/creative/` and registered in `data/creative-work.json`.
 
 ---
 
-## 📜 Certifications
+## 11. Certifications & Learning
 
-> Topic list preserved from prior profile records; credential IDs, completion dates, and verification links are omitted where not stored in this repository.
+> Topic records preserved from prior profile entries; issuing organisations, credential IDs, dates, and verification links are not yet stored in this repository and are omitted rather than invented.
 
-| Certification Topic | Focus Area |
+| Topic | Verification Status |
 | :--- | :--- |
-| **Introduction to Modern AI** | Artificial Intelligence fundamentals |
-| **AWS Cloud Essentials** | Cloud computing basics (AWS) |
-| **Introduction to Data Science** | Data analysis & foundational ML workflows |
-| **Introduction to Cyber Security** | Security fundamentals & threat awareness |
-| **Introduction to IoT** | Connected devices & digital systems |
+| **Introduction to Modern AI** | Credential link / issuer not yet added |
+| **AWS Cloud Essentials** | Credential link / issuer not yet added |
+| **Introduction to Data Science** | Credential link / issuer not yet added |
+| **Introduction to Cyber Security** | Credential link / issuer not yet added |
+| **Introduction to IoT** | Credential link / issuer not yet added |
 
 ---
 
-## 🎨 Creative Design Skills
-
-Beyond software engineering, **SD** designs and communicates visually through clean layout, contrast, and typography.
-
-| Creative Capability | Tools & Application |
-| :--- | :--- |
-| **Canva** | Event posters, visual layouts, and promotional graphics |
-| **Adobe Express** | Rapid digital content creation and visual assets |
-| **Poster Design** | Typographic hierarchy and balanced composition |
-| **Visual Editing & Creative Design** | Presentation decks, graphics, and UI aesthetics |
-
----
-
-## 💎 Personal Quote
-
-<p align="center">
-  <img src="assets/quote-glass.svg" width="100%" alt="My goal is big, but my determination is bigger."/>
-</p>
-
----
-
-## 🌐 Social Links
+## 12. Contact
 
 <p align="center">
   ⌘ <a href="https://github.com/SowmyadamodaranJ">GitHub</a> &nbsp;·&nbsp;
@@ -265,5 +288,5 @@ Beyond software engineering, **SD** designs and communicates visually through cl
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:041026,50:1D4ED8,100:60A5FA&height=95&section=footer&text=SD%20%E2%80%A2%20AI%20%C2%B7%20Software%20Engineering%20%C2%B7%20Creative%20Technology&fontColor=ffffff&fontSize=15" width="100%" alt="SD footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05132E,50:0C2658,100:7DD3FC&height=90&section=footer&text=SD%20%E2%80%A2%20AI%20%C2%B7%20Software%20Engineering%20%C2%B7%20Creative%20Technology&fontColor=ffffff&fontSize=15" width="100%" alt="SD footer wave"/>
 </p>
