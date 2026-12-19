@@ -1,128 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" width="1200" height="315" fill="none" role="img" aria-label="SD — AI, Software Engineering, and Creative Technology">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" fill="none" role="img" aria-label="Sowmya Damodaran J — AI Engineering, Full-Stack Development, and Creative Design">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="315" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05132E"/>
-      <stop offset="50%" stop-color="#0C2658"/>
-      <stop offset="100%" stop-color="#133B82"/>
-    </linearGradient>
-
-    <radialGradient id="orbIce" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbWhite" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="glassSurface" x1="0" y1="0" x2="1200" y2="315" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-    </linearGradient>
-
-    <linearGradient id="glassBorder" x1="0" y1="0" x2="1200" y2="315" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
-      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.82"/>
-    </linearGradient>
-
-    <linearGradient id="titleGrad" x1="420" y1="80" x2="780" y2="155" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E0F2FE"/>
-      <stop offset="100%" stop-color="#BAE6FD"/>
+      <stop offset="52%" stop-color="#F0F7FF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
     </linearGradient>
-
-    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
-      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbJade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#99F6E4" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#99F6E4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassSurface" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#F0F9FF" stop-opacity="0.62"/>
     </linearGradient>
-
+    <linearGradient id="accentRule" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
     <filter id="blurOrb" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="38"/>
+      <feGaussianBlur stdDeviation="34"/>
     </filter>
-    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
     <clipPath id="canvasClip">
-      <rect x="0" y="0" width="1200" height="315" rx="24"/>
-    </clipPath>
-    <clipPath id="glassCardClip">
-      <rect x="28" y="22" width="1144" height="271" rx="22"/>
+      <rect x="0" y="0" width="1200" height="290" rx="22"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#canvasClip)">
-    <rect width="1200" height="315" fill="url(#bgGrad)"/>
+    <rect width="1200" height="290" fill="url(#bgGrad)"/>
 
     <g filter="url(#blurOrb)">
-      <circle cx="240" cy="95" r="150" fill="url(#orbIce)">
-        <animate attributeName="cx" values="240;280;240" dur="14s" repeatCount="indefinite"/>
+      <circle cx="190" cy="80" r="145" fill="url(#orbBlue)">
+        <animate attributeName="cx" values="190;230;190" dur="14s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="960" cy="105" r="145" fill="url(#orbWhite)">
-        <animate attributeName="cx" values="960;920;960" dur="14s" repeatCount="indefinite"/>
+      <circle cx="1010" cy="210" r="150" fill="url(#orbJade)">
+        <animate attributeName="cx" values="1010;965;1010" dur="14s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <path d="M-40,230 C240,188 460,285 720,224 C940,170 1070,250 1240,210 L1240,320 L-40,320 Z" fill="url(#waveGrad)" opacity="0.55">
-      <animate attributeName="d"
-        values="M-40,230 C240,188 460,285 720,224 C940,170 1070,250 1240,210 L1240,320 L-40,320 Z;
-                M-40,218 C250,258 470,185 730,238 C945,280 1075,192 1240,225 L1240,320 L-40,320 Z;
-                M-40,230 C240,188 460,285 720,224 C940,170 1070,250 1240,210 L1240,320 L-40,320 Z"
-        dur="13s" repeatCount="indefinite"/>
-    </path>
-
-    <g clip-path="url(#glassCardClip)">
-      <rect x="28" y="22" width="1144" height="271" rx="22" fill="url(#glassSurface)"/>
-      <path d="M 28 22 L 1172 22 L 1172 118 Q 600 152 28 108 Z" fill="#FFFFFF" opacity="0.06"/>
-    </g>
-    <rect x="28" y="22" width="1144" height="271" rx="22" stroke="url(#glassBorder)" stroke-width="1.4"/>
+    <rect x="26" y="20" width="1148" height="250" rx="20" fill="url(#glassSurface)" stroke="#CBD5E1" stroke-width="1.4"/>
+    <path d="M 26 40 Q 26 20 46 20 L 1154 20 Q 1174 20 1174 40 L 1174 96 Q 600 124 26 92 Z" fill="#FFFFFF" opacity="0.55"/>
 
     <!-- Top Metadata Pills -->
-    <g transform="translate(58, 44)">
-      <rect x="0" y="0" width="290" height="28" rx="14" fill="#071636" fill-opacity="0.6" stroke="#BAE6FD" stroke-opacity="0.55"/>
-      <text x="145" y="18" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#FFFFFF">B.TECH IT · THIRD YEAR (2024–2028)</text>
+    <g transform="translate(56, 44)">
+      <rect width="276" height="26" rx="13" fill="#F0F7FF" stroke="#BFDBFE" stroke-width="1"/>
+      <text x="138" y="17" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#0F172A">B.TECH IT · 2024–2028 · CIT</text>
+    </g>
+    <g transform="translate(954, 44)">
+      <rect width="190" height="26" rx="13" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+      <text x="95" y="17" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#0F766E">CHENNAI, INDIA</text>
     </g>
 
-    <g transform="translate(918, 44)">
-      <rect x="0" y="0" width="224" height="28" rx="14" fill="#071636" fill-opacity="0.6" stroke="#FFFFFF" stroke-opacity="0.5"/>
-      <text x="112" y="18" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#E0F2FE">CHENNAI, INDIA</text>
-    </g>
-
-    <!-- SD Identity Title -->
-    <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="62" font-weight="800" letter-spacing="8" fill="url(#titleGrad)" filter="url(#softGlow)">
-      SD
+    <!-- Primary Full Name Heading -->
+    <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="1.2" fill="#0F172A">
+      Sowmya Damodaran J
     </text>
 
-    <!-- Positioning Line -->
-    <text x="600" y="172" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', monospace" font-size="15.5" font-weight="600" letter-spacing="1.8" fill="#FFFFFF">
-      SD — AI · Software Engineering · Creative Technology
+    <rect x="470" y="144" width="260" height="3" rx="1.5" fill="url(#accentRule)"/>
+
+    <!-- Career Direction Line -->
+    <text x="600" y="178" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', monospace" font-size="15" font-weight="600" letter-spacing="0.6" fill="#0F766E">
+      AI &amp; Agentic Systems · Full-Stack Engineering · Creative Design
     </text>
 
-    <!-- Integrated Personal Quote (merged cleanly into Hero) -->
-    <text x="600" y="206" text-anchor="middle" font-family="'Segoe UI', Georgia, serif" font-size="16" font-style="italic" font-weight="600" fill="#E0F2FE">
+    <!-- Exact Personal Quote -->
+    <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI', Georgia, serif" font-size="16" font-style="italic" font-weight="600" fill="#334155">
       “My goal is big, but my determination is bigger.”
     </text>
 
-    <!-- White & Ice-Blue Direction Pills -->
-    <g transform="translate(194, 232)">
-      <rect x="0" y="0" width="186" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="1"/>
-      <text x="93" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">AI &amp; Agentic AI</text>
+    <!-- Compact Direction Pills -->
+    <g transform="translate(274, 228)">
+      <rect x="0" y="0" width="152" height="28" rx="14" fill="#E0F2FE" stroke="#BAE6FD"/>
+      <text x="76" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">AI Engineering</text>
 
-      <rect x="204" y="0" width="194" height="32" rx="16" fill="#7DD3FC" fill-opacity="0.16" stroke="#BAE6FD" stroke-opacity="0.62" stroke-width="1"/>
-      <text x="301" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E0F2FE">Machine Learning</text>
+      <rect x="166" y="0" width="144" height="28" rx="14" fill="#CCFBF1" stroke="#99F6E4"/>
+      <text x="238" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">Agentic AI</text>
 
-      <rect x="416" y="0" width="204" height="32" rx="16" fill="#2563EB" fill-opacity="0.28" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1"/>
-      <text x="518" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Full-Stack Engineering</text>
+      <rect x="324" y="0" width="166" height="28" rx="14" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <text x="407" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Full-Stack Dev</text>
 
-      <rect x="638" y="0" width="174" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.14" stroke="#BAE6FD" stroke-opacity="0.58" stroke-width="1"/>
-      <text x="725" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Creative Design</text>
+      <rect x="504" y="0" width="148" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE"/>
+      <text x="578" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#3730A3">Creative Design</text>
     </g>
   </g>
 </svg>

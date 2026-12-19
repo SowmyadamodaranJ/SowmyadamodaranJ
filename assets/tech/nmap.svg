@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 32" width="86" height="32" fill="none" role="img" aria-label="Nmap">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="86" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#061533"/>
-      <stop offset="100%" stop-color="#0E295E"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0F7FF"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="86" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.35"/>
+    <linearGradient id="rim" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
     </linearGradient>
   </defs>
   <rect x="0.75" y="0.75" width="84.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
   <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
-    <path d="M12 5C6.5 5 2 9.5 2 12s4.5 7 10 7 10-4.5 10-7-4.5-7-10-7zm0 11.5c-2.5 0-4.5-2-4.5-4.5S9.5 7.5 12 7.5s4.5 2 4.5 4.5-2 4.5-4.5 4.5zm0-7a2.5 2.5 0 100 5 2.5 2.5 0 000-5z" fill="#22D3EE"/>
+    <path d="M12 5C6.5 5 2 9.5 2 12s4.5 7 10 7 10-4.5 10-7-4.5-7-10-7zm0 11.5c-2.5 0-4.5-2-4.5-4.5S9.5 7.5 12 7.5s4.5 2 4.5 4.5-2 4.5-4.5 4.5zm0-7a2.5 2.5 0 100 5 2.5 2.5 0 000-5z" fill="#0284C7"/>
   </svg>
-  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Nmap</text>
+  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Nmap</text>
 </svg>

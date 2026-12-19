@@ -1,25 +1,13 @@
 {
-  "owner": "SD",
+  "owner": "Sowmya Damodaran J",
   "github_username": "SowmyadamodaranJ",
   "projects": [
     {
-      "id": "archnexus",
-      "name": "ARCHNEXUS",
-      "status": "undocumented",
-      "problem_addressed": "Undocumented — repository and specification have not yet been published under SowmyadamodaranJ.",
-      "what_built": "Undocumented.",
-      "technologies": [],
-      "repository_url": null,
-      "live_demo_url": null,
-      "evidence_links": [],
-      "notes": "Listed per portfolio roadmap; awaiting public repository or documentation link."
-    },
-    {
       "id": "smart-factory-pdm",
-      "name": "Smart Factory Predictive Maintenance (PdM)",
+      "name": "Smart Factory Predictive Maintenance",
       "status": "engineering_prototype",
       "problem_addressed": "Predicting industrial machinery component failures ahead of breakdown using multi-source hourly telemetry, error logs, and maintenance history.",
-      "what_built": "End-to-end MLOps prototype combining single-pass authentic data loading, 31 lag/rolling engineered features, chronological train/test splitting, XGBoost v2.0.0 classification, TreeSHAP waterfall explanations, Flask API inference (<15ms), SQLite prediction storage, React Vite dashboard, MLflow experiment tracking, and DVC pipeline definitions.",
+      "what_built": "End-to-end MLOps prototype combining single-pass authentic data loading, 31 lag/rolling engineered features, chronological train/test splitting, XGBoost v2.0.0 classification, TreeSHAP waterfall explanations, Flask API inference (backend/app.py), SQLite prediction storage, React Vite frontend (frontend/), secondary Streamlit dashboard (src/dashboard/app.py), MLflow experiment tracking, and DVC pipeline definitions.",
       "technologies": [
         "Python",
         "XGBoost",
@@ -27,6 +15,7 @@
         "SHAP",
         "Flask",
         "React",
+        "Streamlit",
         "Docker",
         "DVC"
       ],
@@ -42,14 +31,14 @@
           "url": "https://github.com/SowmyadamodaranJ/MLOPS/blob/main/PHASE_6_FINAL_AUDIT_REPORT.md"
         }
       ],
-      "notes": "Verified 80–85% working PBL prototype in MLOPS repository; Docker Compose files are validated, though Docker Desktop was not run on the local Windows host."
+      "notes": "Verified working PBL prototype (Flask backend + React Vite primary UI + Streamlit secondary UI). Docker Compose files are present, though Docker Desktop was not run on the local Windows host."
     },
     {
       "id": "mentora-ai-interview-coach",
-      "name": "Mentora — AI Interview Coach",
+      "name": "Mentora AI Interview Coach",
       "status": "live_web_application",
-      "problem_addressed": "Providing structured mock interview practice with session tracking, feedback views, and progress analytics.",
-      "what_built": "React + TypeScript + Tailwind CSS web application deployed on Vercel with Supabase client integration, Recharts analytics, authentication page, dashboard, interview session flow, feedback review, history, and settings pages.",
+      "problem_addressed": "Providing structured AI-powered mock interview practice with session tracking, feedback views, and progress analytics.",
+      "what_built": "React + TypeScript + Tailwind CSS web application deployed on Vercel with Supabase client integration, Recharts analytics, authentication page, dashboard, mock interview session flow, feedback review, history, and settings pages.",
       "technologies": [
         "React",
         "TypeScript",
@@ -75,10 +64,10 @@
     },
     {
       "id": "harvestops-agtech",
-      "name": "HarvestOps — AgTech",
+      "name": "HarvestOps",
       "status": "private_prototype",
-      "problem_addressed": "Supporting post-harvest farmer decisions between immediate selling and storage across local mandi markets.",
-      "what_built": "Prototype-stage Progressive Web App (PWA) workflow for SELL / STORE decision support and smart mandi market comparison; SMS and WhatsApp communication flows remain planned concepts.",
+      "problem_addressed": "Supporting farmer post-harvest decisions between immediate selling and storage across local mandi markets.",
+      "what_built": "Prototype-stage AgTech decision-support workflow for SELL / STORE / mandi comparison and farmer-oriented information flows; SMS and WhatsApp communication concepts remain planned.",
       "technologies": [
         "React",
         "FastAPI",

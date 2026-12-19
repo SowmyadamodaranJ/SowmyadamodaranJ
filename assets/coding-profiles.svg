@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="1200" height="285" fill="none" role="img" aria-label="SD Coding and Problem-Solving — LeetCode and CodeChef">
   <defs>
     <linearGradient id="cpBg" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05132E"/>
-      <stop offset="50%" stop-color="#0B224D"/>
-      <stop offset="100%" stop-color="#081A3D"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F0F7FF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
     </linearGradient>
     <linearGradient id="cpGlass" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
     </linearGradient>
     <linearGradient id="cpRim" x1="0" y1="0" x2="1200" y2="285" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#99F6E4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#6366F1"/>
     </linearGradient>
     <clipPath id="cpClip">
       <rect width="1200" height="285" rx="22"/>
@@ -29,47 +29,47 @@
     <rect x="20" y="14" width="1160" height="257" rx="20" fill="url(#cpGlass)" stroke="url(#cpRim)" stroke-width="1.4"/>
 
     <!-- Header -->
-    <text x="48" y="45" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.2" fill="#FFFFFF">SD · CODING &amp; PROBLEM-SOLVING</text>
-    <rect x="315" y="29" width="276" height="22" rx="11" fill="#2563EB" fill-opacity="0.32" stroke="#93C5FD" stroke-opacity="0.6"/>
-    <circle cx="330" cy="40" r="3.5" fill="#FFFFFF">
+    <text x="48" y="45" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="800" letter-spacing="2.2" fill="#0F172A">CODING &amp; PROBLEM SOLVING</text>
+    <rect x="296" y="29" width="276" height="22" rx="11" fill="#F0FDFA" fill-opacity="0.98" stroke="#99F6E4" stroke-opacity="1"/>
+    <circle cx="311" cy="40" r="3.5" fill="#0D9488">
       <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="342" y="44" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FFFFFF">656 VERIFIED PROBLEMS (LC + CC)</text>
-    <text x="1152" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">Synced: 2026-12-19 01:05 IST</text>
+    <text x="323" y="44" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#F0F9FF">656 VERIFIED PROBLEMS (LC + CC)</text>
+    <text x="1152" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#475569">Synced: 2026-12-19 10:30 IST</text>
 
     <!-- Panel 1: LeetCode -->
     <g transform="translate(44, 66)">
-      <rect width="540" height="184" rx="16" fill="#041026" fill-opacity="0.68" stroke="#FFFFFF" stroke-opacity="0.48"/>
-      <text x="24" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">LeetCode</text>
-      <text x="110" y="32" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">@Sowmya_damodaran</text>
-      <text x="516" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">Rank #435238</text>
+      <rect width="540" height="184" rx="16" fill="#F8FAFC" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="1"/>
+      <text x="24" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#0F172A">LeetCode</text>
+      <text x="110" y="32" font-family="'Fira Code', monospace" font-size="11.5" fill="#0F766E">@Sowmya_damodaran</text>
+      <text x="516" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#475569">Rank #435238</text>
 
       <!-- Animated Progress Ring -->
-      <circle cx="90" cy="112" r="38" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="7"/>
-      <circle cx="90" cy="112" r="38" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-dasharray="73 245" transform="rotate(-90 90 112)">
+      <circle cx="90" cy="112" r="38" stroke="#CBD5E1" stroke-opacity="1" stroke-width="7"/>
+      <circle cx="90" cy="112" r="38" stroke="#0D9488" stroke-width="7" stroke-linecap="round" stroke-dasharray="73 245" transform="rotate(-90 90 112)">
         <animate attributeName="stroke-dasharray" from="0 245" to="73 245" dur="1.4s" fill="freeze"/>
       </circle>
-      <text x="90" y="116" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">342</text>
-      <text x="90" y="134" text-anchor="middle" font-family="'Fira Code', monospace" font-size="9.5" fill="#BAE6FD">SOLVED</text>
+      <text x="90" y="116" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#0F172A">342</text>
+      <text x="90" y="134" text-anchor="middle" font-family="'Fira Code', monospace" font-size="9.5" fill="#475569">SOLVED</text>
 
       <!-- Easy / Medium / Hard Animated Bars -->
-      <text x="166" y="72" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Easy</text>
-      <text x="516" y="72" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">226 / 980</text>
-      <rect x="166" y="79" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
-      <rect x="166" y="79" width="64" height="7" rx="3.5" fill="#FFFFFF">
+      <text x="166" y="72" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F172A">Easy</text>
+      <text x="516" y="72" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#475569">226 / 980</text>
+      <rect x="166" y="79" width="350" height="7" rx="3.5" fill="#0D9488" fill-opacity="0.12"/>
+      <rect x="166" y="79" width="64" height="7" rx="3.5" fill="#0D9488">
         <animate attributeName="width" from="0" to="64" dur="1.1s" fill="freeze"/>
       </rect>
 
-      <text x="166" y="109" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#BAE6FD">Medium</text>
-      <text x="516" y="109" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">110 / 2162</text>
-      <rect x="166" y="116" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <text x="166" y="109" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#475569">Medium</text>
+      <text x="516" y="109" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#475569">110 / 2162</text>
+      <rect x="166" y="116" width="350" height="7" rx="3.5" fill="#0D9488" fill-opacity="0.12"/>
       <rect x="166" y="116" width="14" height="7" rx="3.5" fill="#38BDF8">
         <animate attributeName="width" from="0" to="14" dur="1.3s" fill="freeze"/>
       </rect>
 
-      <text x="166" y="146" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#93C5FD">Hard</text>
-      <text x="516" y="146" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#BAE6FD">6 / 1001</text>
-      <rect x="166" y="153" width="350" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <text x="166" y="146" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0F766E">Hard</text>
+      <text x="516" y="146" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#475569">6 / 1001</text>
+      <rect x="166" y="153" width="350" height="7" rx="3.5" fill="#0D9488" fill-opacity="0.12"/>
       <rect x="166" y="153" width="8" height="7" rx="3.5" fill="#2563EB">
         <animate attributeName="width" from="0" to="8" dur="1.5s" fill="freeze"/>
       </rect>
@@ -77,17 +77,17 @@
 
     <!-- Panel 2: CodeChef -->
     <g transform="translate(616, 66)">
-      <rect width="540" height="184" rx="16" fill="#041026" fill-opacity="0.68" stroke="#7DD3FC" stroke-opacity="0.48"/>
-      <text x="26" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">CodeChef</text>
-      <text x="514" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">@damodaran_2007</text>
+      <rect width="540" height="184" rx="16" fill="#F8FAFC" fill-opacity="0.94" stroke="#BFDBFE" stroke-opacity="1"/>
+      <text x="26" y="32" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#0F172A">CodeChef</text>
+      <text x="514" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="11.5" fill="#0F766E">@damodaran_2007</text>
 
-      <text x="26" y="84" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">314</text>
-      <text x="120" y="76" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E0F2FE">Total Problems Solved</text>
-      <text x="120" y="96" font-family="'Fira Code', monospace" font-size="11.5" fill="#93C5FD">Verified on public CodeChef profile</text>
+      <text x="26" y="84" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#0F172A">314</text>
+      <text x="120" y="76" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#334155">Total Problems Solved</text>
+      <text x="120" y="96" font-family="'Fira Code', monospace" font-size="11.5" fill="#0F766E">Verified on public CodeChef profile</text>
 
-      <text x="26" y="128" font-family="'Fira Code', monospace" font-size="12.5" font-weight="700" fill="#FFFFFF">Rating: 902 <tspan fill="#BAE6FD" font-weight="500">(Peak 903 · 1★)</tspan></text>
+      <text x="26" y="128" font-family="'Fira Code', monospace" font-size="12.5" font-weight="700" fill="#0F172A">Rating: 902 <tspan fill="#475569" font-weight="500">(Peak 903 · 1★)</tspan></text>
 
-      <rect x="26" y="152" width="488" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="26" y="152" width="488" height="7" rx="3.5" fill="#0D9488" fill-opacity="0.12"/>
       <rect x="26" y="152" width="301" height="7" rx="3.5" fill="url(#barBlue)">
         <animate attributeName="width" from="0" to="301" dur="1.4s" fill="freeze"/>
       </rect>

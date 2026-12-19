@@ -136,9 +136,9 @@ class DailyMomentumTests(unittest.TestCase):
             ET.parse(dm)
             ET.parse(cp)
             self.assertIn("--", sp.read_text(encoding="utf-8"))
-            self.assertIn("SD · CONTRIBUTION ARCADE", ac.read_text(encoding="utf-8"))
+            self.assertIn("CONTRIBUTION ARCADE", ac.read_text(encoding="utf-8"))
             self.assertIn("Unavailable", dm.read_text(encoding="utf-8"))
-            self.assertIn("SD · CODING &amp; PROBLEM-SOLVING", cp.read_text(encoding="utf-8"))
+            self.assertIn("CODING &amp; PROBLEM SOLVING", cp.read_text(encoding="utf-8"))
             self.assertIn("Weekly Momentum Review", wr.read_text(encoding="utf-8"))
 
     def test_contribution_arcade_verified_render(self) -> None:

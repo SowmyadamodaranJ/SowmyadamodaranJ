@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 32" width="126" height="32" fill="none" role="img" aria-label="Burp Suite">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="126" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#061533"/>
-      <stop offset="100%" stop-color="#0E295E"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0F7FF"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="126" y2="32" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F97316" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.35"/>
+    <linearGradient id="rim" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
     </linearGradient>
   </defs>
   <rect x="0.75" y="0.75" width="124.5" height="30.5" rx="9" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.1"/>
   <svg x="12" y="8" width="16" height="16" viewBox="0 0 24 24">
-    <path d="M0 0v24h24V0Zm11.063 3.357h1.874v2.756L10.41 9.2h2.527v3.748h4.579l-4.578 5.592v2.104h-1.876v-2.758l2.528-3.086h-2.527V11.05h-4.58l4.58-5.592Z" fill="#FFFFFF"/>
+    <path d="M0 0v24h24V0Zm11.063 3.357h1.874v2.756L10.41 9.2h2.527v3.748h4.579l-4.578 5.592v2.104h-1.876v-2.758l2.528-3.086h-2.527V11.05h-4.58l4.58-5.592Z" fill="#0284C7"/>
   </svg>
-  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Burp Suite</text>
+  <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Burp Suite</text>
 </svg>
