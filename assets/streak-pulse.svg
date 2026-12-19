@@ -55,12 +55,12 @@
     <path d="M 20 34 Q 20 14 40 14 L 1160 14 Q 1180 14 1180 34 L 1180 95 Q 600 120 20 88 Z" fill="#FFFFFF" opacity="0.55"/>
 
     <text x="52" y="44" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="800" letter-spacing="2.2" fill="#0F172A">STREAK PULSE</text>
-    <text x="1148" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="600" fill="#475569">Verified: GitHub Public Calendar · Through 2026-12-19</text>
+    <text x="1148" y="44" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="600" fill="#475569">Verified: GitHub GraphQL API · Through 2026-12-19</text>
 
     <!-- Left Metric: Total Contributions -->
     <text x="235" y="92" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#475569">TOTAL CONTRIBUTIONS</text>
-    <text x="235" y="136" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="#F0F9FF">96</text>
-    <text x="235" y="160" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11.5" fill="#0F766E">26 active days (12m)</text>
+    <text x="235" y="136" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="#F0F9FF">97</text>
+    <text x="235" y="160" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11.5" fill="#0F766E">27 active days (12m)</text>
 
     <line x1="425" y1="68" x2="425" y2="172" stroke="#CBD5E1" stroke-opacity="1" stroke-width="1"/>
     <line x1="775" y1="68" x2="775" y2="172" stroke="#CBD5E1" stroke-opacity="1" stroke-width="1"/>
@@ -74,9 +74,9 @@
 
     <path d="M600 66 C600 66 607 72 607 78 C607 82 604 85 600 85 C596 85 593 82 593 78 C593 74.5 595.5 72 597 70 C597 72 598.5 73.5 599.5 73.5 C599.5 70.5 600 66 600 66 Z" fill="url(#flameGrad)"/>
 
-    <text x="600" y="124" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#0F172A">0</text>
-    <text x="600" y="143" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#334155">CURRENT STREAK (DAYS)</text>
-    <text x="600" y="186" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" fill="#0F172A">No active streak</text>
+    <text x="600" y="124" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#0F172A">1</text>
+    <text x="600" y="143" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#334155">CURRENT STREAK (DAY)</text>
+    <text x="600" y="186" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11" fill="#0F172A">Dec 19, 2026</text>
 
     <!-- Right Metric: Longest Streak -->
     <text x="965" y="92" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#475569">LONGEST STREAK</text>
@@ -448,9 +448,9 @@
     <rect x="1102.5" y="272" width="15" height="15" rx="3.2" fill="#0284C7" fill-opacity="0.95"><title>2026-12-16: 8 contributions</title></rect>
     <rect x="1102.5" y="292" width="15" height="15" rx="3.2" fill="#E2E8F0" fill-opacity="0.75"><title>2026-12-17: 0 contributions</title></rect>
     <rect x="1102.5" y="312" width="15" height="15" rx="3.2" fill="#E2E8F0" fill-opacity="0.75"><title>2026-12-18: 0 contributions</title></rect>
-    <rect x="1102.5" y="332" width="15" height="15" rx="3.2" fill="#E2E8F0" fill-opacity="0.75"><title>2026-12-19: 0 contributions</title></rect>
+    <rect x="1102.5" y="332" width="15" height="15" rx="3.2" fill="#BAE6FD" fill-opacity="0.95"><title>2026-12-19: 1 contributions</title></rect>
 
-    <text x="82" y="370" font-family="'Fira Code', monospace" font-size="11" fill="#475569">52-Week Contribution Activity · Synced 2026-12-19 10:30 IST</text>
+    <text x="82" y="370" font-family="'Fira Code', monospace" font-size="11" fill="#475569">52-Week Contribution Activity · Synced 2026-12-19 10:34 IST</text>
     <g transform="translate(960, 358)">
       <text x="0" y="11" font-family="'Fira Code', monospace" font-size="10.5" fill="#475569">Less</text>
       <rect x="34" y="1" width="12" height="12" rx="2.5" fill="#E2E8F0"/>
